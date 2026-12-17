@@ -16,7 +16,7 @@
         "Students mark revisions complete. A panelist or chairperson checks the updated manuscript and verifies each item."
       ],
       decision: "The recording stays available alongside the suggested checklist. A reviewer can return to the original discussion when a transcript is ambiguous, and only a reviewer can verify the change.",
-      link: ["GitHub", "https://github.com/chestermpalad-dev/TheSync", "githubSolid"]
+      link: ["Visit website", "https://thesyncsystem.online/", "layout"]
     },
     {
       name: "LinkVault", file: "LinkVault", art: "vault", category: "Independent · Productivity",
@@ -29,13 +29,14 @@
       link: ["Visit website", "https://linkv4ult.vercel.app/", "layout"]
     },
     {
-      name: "ResolveNest AI", file: "ResolveNest", art: "nest", category: "Independent · Customer support",
+      name: "ResolveNest", file: "ResolveNest", art: "nest", category: "Independent · Customer support",
       intro: "A shared support inbox where teams can assign tickets, keep internal notes and review suggested replies before contacting a customer.",
       tech: ["JavaScript", "Node.js", "PostgreSQL", "REST APIs", "TOTP"],
       challenge: "When a support request changes hands, the next agent needs the customer’s history, the steps already taken and a clear owner for the next reply.",
       role: "I worked on the ticket queue, workspace access and account security. I also built an assisted drafting flow that lets the agent review and edit a suggestion before sending it.",
       steps: ["Organize incoming tickets by priority, status and assignee.", "Review the conversation and leave private notes for other agents in the workspace.", "Consult knowledge base articles, edit a suggested response and send the approved reply.", "Track ticket changes and account activity for later review."],
-      decision: "The workspace boundary matters at every step. Membership and roles determine who can see or change a ticket. Two-factor authentication adds a second check at sign-in."
+      decision: "The workspace boundary matters at every step. Membership and roles determine who can see or change a ticket. Two-factor authentication adds a second check at sign-in.",
+      link: ["Visit website", "https://resolvenest-chestermpalad.vercel.app/", "layout"]
     }
   ];
   const tags = items => '<div class="tags">' + items.map(t => '<span>' + t + '</span>').join('') + '</div>';
