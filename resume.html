@@ -4,63 +4,146 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chester Mikhail Palad · Résumé</title>
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.svg">
 <style>
-@font-face{font-family:DM;src:url(assets/fonts/dm-sans-400.woff);font-weight:400}
-@font-face{font-family:DM;src:url(assets/fonts/dm-sans-700.woff);font-weight:700}
-*{box-sizing:border-box}
-body{font:16px/1.48 DM,Arial,sans-serif;color:#181b1f;background:#e7e8eb;margin:0}
-main,nav{max-width:850px;margin:auto}
-nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
-nav a{font-weight:bold}
-button{font:inherit;font-weight:700;color:#101115;border:0;background:#ffcc39;border-radius:7px;padding:10px 17px;cursor:pointer}
-main{padding:clamp(24px,6vw,70px);background:white;box-shadow:0 8px 44px #14212e13;margin-bottom:40px}
-a{color:#173b5b;text-underline-offset:3px;overflow-wrap:anywhere}
-h1,h2,h3,p,ul{margin:0}
-h1{font-size:2.4em;line-height:1.05;letter-spacing:-.045em}
-header>p{font-size:1.25em;margin:5px 0;color:#424954}
-.links{display:flex;gap:4px 16px;flex-wrap:wrap}
-h2{font-size:1.12em;margin:22px 0 8px;padding-bottom:3px;border-bottom:1px solid #bcbfc3}
-h3{font-size:1em;margin:10px 0 3px}
-h3 span{font-weight:400;color:#475164}
-ul{padding-left:1.25em}
-li+li,p+p{margin-top:3px}
-@media(max-width:900px){nav{padding:14px 20px}}
-@media(max-width:490px){h1{font-size:2em}h3 span{display:block}button{font-size:.92em}}
-@page{size:A4;margin:14mm 16mm}
-@media print{body{font-size:10.35pt;line-height:1.38;background:white}main{box-shadow:none;padding:0;margin:0;max-width:none}nav{display:none}h2{margin:13px 0 5px}h3{margin:7px 0 1px}article,section{break-inside:avoid}a{color:inherit}}
+* { box-sizing:border-box }
+body { margin:0; background:#eee; color:black; font:17px/1.4 "Times New Roman",Times,serif }
+nav,main { max-width:920px; margin:auto }
+nav { display:flex; justify-content:space-between; align-items:center; padding:16px; font:bold 15px Arial,sans-serif }
+button { background:white; color:black; border:1px solid; border-radius:5px; font:inherit; padding:10px 15px; cursor:pointer }
+button:hover { background:#eee }
+main { padding:clamp(18px,6vw,64px); background:white; margin-bottom:36px }
+a { color:inherit; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; overflow-wrap:anywhere }
+a:hover { text-decoration-thickness:2px }
+header { text-align:center }
+h1,h2,h3,p,ul,dl,dd { margin:0 }
+h1 { font-size:2em; line-height:1.15 }
+header p { margin:5px 0; font-weight:bold }
+.contact { display:flex; flex-wrap:wrap; justify-content:center; font-size:.94em }
+.contact>* { padding:0 .6em }
+.contact>*+* { border-left:1px solid }
+h2 { margin:1.15em 0 .4em; font-size:1.12em; border-bottom:1px solid }
+h3 { display:flex; justify-content:space-between; align-items:baseline; gap:0 1em; flex-wrap:wrap; font-size:1.06em }
+h3 span { font-size:.94em; font-weight:normal }
+article+article { margin-top:.8em }
+ul { padding-left:1.25em }
+li+li { margin-top:.18em }
+dl { display:grid; grid-template-columns:max-content 1fr; gap:.15em 1em }
+dt { font-weight:bold }
+ul+dl { margin-top:.6em }
+@media screen and (max-width:760px) {
+  body { font-size:16px }
+  h1 { font-size:1.65em }
+  .contact,h3 { flex-direction:column }
+  .contact>*+* { border:none }
+  dl { display:block }
+  dt { margin-top:.5em }
+}
+@page { size:A4; margin:12mm 14mm }
+@media print {
+  body { background:white; font-size:10.5pt; line-height:1.16 }
+  nav { display:none }
+  main { margin:0; padding:0; max-width:none }
+  a { text-decoration:none }
+  h1 { font-size:19pt }
+  header p { margin:2pt 0 }
+  h2 { margin:6pt 0 3pt; break-after:avoid }
+  article+article { margin-top:4pt }
+  li+li { margin-top:1pt }
+  ul+dl { margin-top:3pt }
+  dl { row-gap:1pt }
+  article,li { break-inside:avoid }
+}
 </style>
 </head>
 <body>
-<nav><a href="index.html#home">Portfolio</a><button type="button" onclick="window.print()">Print or save PDF</button></nav>
+<nav><a href="index.html#home">← Portfolio</a><button type="button" onclick="window.print()">Print or save PDF</button></nav>
 <main>
-<header><h1>Chester Mikhail Palad</h1><p>Full-stack developer</p>
-<div class="links"><a href="mailto:chestermpalad@gmail.com">chestermpalad@gmail.com</a>
-<a href="https://github.com/chestermpalad-dev">GitHub</a><a href="https://www.linkedin.com/in/chestermikpalad-dev">LinkedIn</a><a href="https://chestermpalad-dev.github.io/">Portfolio</a></div></header>
-<section><h2>Profile</h2>
-<p>Graduating IT student focused on full-stack development. I build role-based web applications, design relational databases and integrate services for file storage, transcription and text processing.</p></section>
-<section><h2>Selected projects</h2>
-<article><h3><a href="https://github.com/chestermpalad-dev/TheSync">TheSync</a> <span>· Full-stack developer, capstone project · 2026</span></h3>
-<ul><li>Built dashboards for students, panelists and chairpersons to manage research groups, manuscripts, scheduling and defense records.</li>
-<li>Integrated Google Drive for manuscripts and AssemblyAI for speaker-labeled transcripts. Connected a Python service to extract key concepts for reviewer assessment.</li>
-<li>Created a revision checklist with separate student completion and panel verification steps. Deployed the Node.js and MySQL application on an Ubuntu VPS with PM2.</li></ul></article>
-<article><h3><a href="https://linkv4ult.vercel.app/">LinkVault</a> <span>· Independent web application</span></h3>
-<ul><li>Built a responsive bookmark manager with React and Tailwind CSS. Connected Supabase accounts to searchable collections, tags and saved links.</li></ul></article>
-<article><h3>ResolveNest AI <span>· Independent software project</span></h3>
-<ul><li>Developed ticket assignment, workspace permissions and a support reply workflow with human review. Worked on two-factor authentication for accounts.</li></ul></article>
+
+<header>
+<h1>CHESTER MIKHAIL PALAD</h1>
+<p>ENTRY-LEVEL SOFTWARE DEVELOPER  |  FULL-STACK DEVELOPMENT</p>
+<div class="contact">
+<span>Sariaya, Quezon, Philippines</span>
+<a href="tel:+639122266018">+639122266018</a>
+<a href="mailto:chestermpalad@gmail.com">chestermpalad@gmail.com</a>
+</div>
+<div class="contact">
+<a href="https://github.com/chestermpalad-dev">github.com/chestermpalad-dev</a>
+<a href="https://chestermpalad-dev.github.io">chestermpalad-dev.github.io</a>
+<a href="https://linkedin.com/in/chestermikpalad-dev">linkedin.com/in/chestermikpalad-dev</a>
+</div>
+</header>
+<section>
+<h2>PROFESSIONAL SUMMARY</h2>
+<p>Graduating Bachelor of Science in Information Technology student with hands-on experience building web applications, APIs, and database-backed features. Familiar with full-stack development, deployment, and integrating third-party services. Seeking a junior software developer role to contribute clean, maintainable code and continue developing production-ready solutions.</p>
 </section>
-<section><h2>Technical skills</h2>
-<p><strong>Front end</strong> &nbsp; HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS</p>
-<p><strong>Back end</strong> &nbsp; Node.js, Express, Python, FastAPI, REST APIs</p>
-<p><strong>Data</strong> &nbsp; MySQL, PostgreSQL, MariaDB, Supabase</p>
-<p><strong>Tools and services</strong> &nbsp; Git, GitHub, Linux, PM2, Vercel, Figma, Google Drive API, AssemblyAI</p>
+<section>
+<h2>PROJECTS</h2>
+<article>
+<h3><a href="https://github.com/chestermpalad-dev/TheSync">TheSync — Research Defense System</a> <span>Capstone Project, 2026</span></h3>
+<ul>
+  <li>Built separate dashboards for students, panelists and chairpersons to submit manuscripts, schedule defenses and record feedback. Integrated Google Drive for manuscript storage.</li>
+  <li>Used AssemblyAI to transcribe each defense and identify speakers. Connected a Python service that extracts key points from the transcript and suggests revisions for panel review.</li>
+  <li>Designed a checklist that lets students mark revisions as complete and panelists verify each change against the manuscript and the original recording.</li>
+  <li>Deployed the Node.js and MySQL application on an Ubuntu server using PM2.</li>
+  <li>Presented TheSync as part of the 2026 IT capstone program.</li>
+</ul>
+</article>
+<article>
+<h3><a href="https://linkv4ult.vercel.app/">LinkVault — Bookmark Manager</a> <span>Personal Project</span></h3>
+<ul>
+  <li>Built a React app for saving links and finding them by title, tag or collection. Used Tailwind CSS to adapt the layout for phones and desktops.</li>
+  <li>Connected Supabase authentication and storage so users can access their bookmarks across devices.</li>
+</ul>
+</article>
+<article>
+<h3>ResolveNest — Customer Support Inbox <span>Personal Project</span></h3>
+<ul>
+  <li>Built a ticket queue where support agents can assign requests, review past conversations and leave private notes for teammates.</li>
+  <li>Added an editor so agents can revise AI-generated replies before sending them to customers.</li>
+  <li>Implemented workspace permissions and helped add two-factor authentication for user accounts.</li>
+</ul>
+</article>
+<article>
+<h3>Front-End Web Design Prototypes</h3>
+<ul>
+  <li><strong><a href="https://chestermpalad-dev.github.io/prototypes/pala/">Pala Pizza</a></strong> — Menu, pizza detail pages, shopping cart and order tracking screen.</li>
+  <li><strong><a href="https://chestermpalad-dev.github.io/prototypes/isla/">Isla Amihan</a></strong> — Villa comparison pages and a reservation summary with check-in and check-out dates.</li>
+  <li><strong><a href="https://chestermpalad-dev.github.io/prototypes/hubog/">Hubog</a></strong> — Furniture catalog, material and size guides, shopping bag and delivery screens.</li>
+  <li><strong><a href="https://chestermpalad-dev.github.io/prototypes/kanto/">Kanto Barber Club</a></strong> — Service menu, booking calendar and personal appointment schedule.</li>
+</ul>
+</article>
 </section>
-<section><h2>Education</h2>
-<p><strong>BS in Information Technology</strong> · CSTC Sariaya · Graduating</p>
+<section>
+<h2>TECHNICAL SKILLS</h2>
+<dl>
+  <dt>Front end</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS</dd>
+  <dt>Back end</dt><dd>Node.js, Express.js, Python, FastAPI, REST APIs</dd>
+  <dt>Databases</dt><dd>SQL, MySQL, PostgreSQL, MariaDB, Supabase</dd>
+  <dt>Tools and services</dt><dd>Git, GitHub, Linux, PM2, Vercel, Figma, Google Drive API, AssemblyAI</dd>
+</dl>
 </section>
-<section><h2>Selected certifications</h2>
-<p><strong>freeCodeCamp</strong> · Responsive Web Design, Front-End Development Libraries, Relational Database</p>
-<p><strong>HackerRank</strong> · Software Engineer, Frontend Developer (React), SQL (Intermediate), REST API (Intermediate)</p>
+<section>
+<h2>EDUCATION</h2>
+<h3>Bachelor of Science in Information Technology <span>2023 - 2027</span></h3>
+<p><em>College of Sciences, Technology, and Communication, Inc. - Sariaya Campus</em> | GWA: 1.25 / 94.5</p>
+</section>
+<section>
+<h2>CERTIFICATIONS &amp; ACHIEVEMENTS</h2>
+<ul>
+  <li>Quezon Province Agri-Fishery Research Forum 2026</li>
+  <li>ITXP2026: DESIGN — Transforming Ideas into Interfaces with Figma</li>
+  <li>ITXP2026: CREATE — Unleashing Your Creativity with Canva</li>
+  <li>ITSC2026: Seminar and Capstone Expo — IGNiTe: Inspire Growth, Nurture Innovation and Transform Excellence through the Power of Information Technology</li>
+  <li>ITSC 2025: ELEVATE — From Data to Decisions: An Introduction to Data Analytics for Future Professionals</li>
+  <li>SYNTAX SEMINAR 2024: Behind the Screens: Exploring System and Web Administration</li>
+  <li>ITSC 2023 LIFT-OFF — Discovering IT Together Through Exploration, Collaboration, and Competition</li>
+</ul>
+<dl>
+  <dt>HackerRank</dt><dd>Software Engineer, Frontend Developer (React), SQL (Intermediate), REST API (Intermediate)</dd>
+  <dt>freeCodeCamp</dt><dd>Responsive Web Design, Front-End Development Libraries, Relational Database</dd>
+</dl>
 </section>
 </main>
 </body>
