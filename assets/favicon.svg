@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="100"
+     height="100"
+     viewBox="0 0 100 100">
+
+  <rect width="100" height="100" rx="18" fill="#101113"/>
+
+  <path
+    transform="translate(5 31) scale(.94)"
+    fill="#ffd02f"
+    fill-rule="evenodd"
+    d="M7 3H32L30 10H12L9 26H27L26 33H2L0 30L4 6Z
+       M29 33L35 3H42L49 17L61 3H68L62 33H54L57.4 16L47 28L40 15L36.6 33Z
+       M65 33L71 3H94L96 6L93 20L89 23H75L73 33Z
+       M77.5 10L76 16H86L87.5 10Z"/>
+</svg>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chester Mikhail Palad · Résumé</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<style>
+@font-face{font-family:DM;src:url(assets/fonts/dm-sans-400.woff);font-weight:400}
+@font-face{font-family:DM;src:url(assets/fonts/dm-sans-700.woff);font-weight:700}
+*{box-sizing:border-box}
+body{font:16px/1.48 DM,Arial,sans-serif;color:#181b1f;background:#e7e8eb;margin:0}
+main,nav{max-width:850px;margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+nav a{font-weight:bold}
+button{font:inherit;font-weight:700;color:#101115;border:0;background:#ffcc39;border-radius:7px;padding:10px 17px;cursor:pointer}
+main{padding:clamp(24px,6vw,70px);background:white;box-shadow:0 8px 44px #14212e13;margin-bottom:40px}
+a{color:#173b5b;text-underline-offset:3px;overflow-wrap:anywhere}
+h1,h2,h3,p,ul{margin:0}
+h1{font-size:2.4em;line-height:1.05;letter-spacing:-.045em}
+header>p{font-size:1.25em;margin:5px 0;color:#424954}
+.links{display:flex;gap:4px 16px;flex-wrap:wrap}
+h2{font-size:1.12em;margin:22px 0 8px;padding-bottom:3px;border-bottom:1px solid #bcbfc3}
+h3{font-size:1em;margin:10px 0 3px}
+h3 span{font-weight:400;color:#475164}
+ul{padding-left:1.25em}
+li+li,p+p{margin-top:3px}
+@media(max-width:900px){nav{padding:14px 20px}}
+@media(max-width:490px){h1{font-size:2em}h3 span{display:block}button{font-size:.92em}}
+@page{size:A4;margin:14mm 16mm}
+@media print{body{font-size:10.35pt;line-height:1.38;background:white}main{box-shadow:none;padding:0;margin:0;max-width:none}nav{display:none}h2{margin:13px 0 5px}h3{margin:7px 0 1px}article,section{break-inside:avoid}a{color:inherit}}
+</style>
+</head>
+<body>
+<nav><a href="index.html#home">Portfolio</a><button type="button" onclick="window.print()">Print or save PDF</button></nav>
+<main>
+<header><h1>Chester Mikhail Palad</h1><p>Full-stack developer</p>
+<div class="links"><a href="mailto:chestermpalad@gmail.com">chestermpalad@gmail.com</a>
+<a href="https://github.com/chestermpalad-dev">GitHub</a><a href="https://www.linkedin.com/in/chestermikpalad-dev">LinkedIn</a><a href="https://chestermpalad-dev.github.io/">Portfolio</a></div></header>
+<section><h2>Profile</h2>
+<p>Graduating IT student focused on full-stack development. I build role-based web applications, design relational databases and integrate services for file storage, transcription and text processing.</p></section>
+<section><h2>Selected projects</h2>
+<article><h3><a href="https://github.com/chestermpalad-dev/TheSync">TheSync</a> <span>· Full-stack developer, capstone project · 2026</span></h3>
+<ul><li>Built dashboards for students, panelists and chairpersons to manage research groups, manuscripts, scheduling and defense records.</li>
+<li>Integrated Google Drive for manuscripts and AssemblyAI for speaker-labeled transcripts. Connected a Python service to extract key concepts for reviewer assessment.</li>
+<li>Created a revision checklist with separate student completion and panel verification steps. Deployed the Node.js and MySQL application on an Ubuntu VPS with PM2.</li></ul></article>
+<article><h3><a href="https://linkv4ult.vercel.app/">LinkVault</a> <span>· Independent web application</span></h3>
+<ul><li>Built a responsive bookmark manager with React and Tailwind CSS. Connected Supabase accounts to searchable collections, tags and saved links.</li></ul></article>
+<article><h3>ResolveNest AI <span>· Independent software project</span></h3>
+<ul><li>Developed ticket assignment, workspace permissions and a support reply workflow with human review. Worked on two-factor authentication for accounts.</li></ul></article>
+</section>
+<section><h2>Technical skills</h2>
+<p><strong>Front end</strong> &nbsp; HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS</p>
+<p><strong>Back end</strong> &nbsp; Node.js, Express, Python, FastAPI, REST APIs</p>
+<p><strong>Data</strong> &nbsp; MySQL, PostgreSQL, MariaDB, Supabase</p>
+<p><strong>Tools and services</strong> &nbsp; Git, GitHub, Linux, PM2, Vercel, Figma, Google Drive API, AssemblyAI</p>
+</section>
+<section><h2>Education</h2>
+<p><strong>BS in Information Technology</strong> · CSTC Sariaya · Graduating</p>
+</section>
+<section><h2>Selected certifications</h2>
+<p><strong>freeCodeCamp</strong> · Responsive Web Design, Front-End Development Libraries, Relational Database</p>
+<p><strong>HackerRank</strong> · Software Engineer, Frontend Developer (React), SQL (Intermediate), REST API (Intermediate)</p>
+</section>
+</main>
+</body>
+</html>

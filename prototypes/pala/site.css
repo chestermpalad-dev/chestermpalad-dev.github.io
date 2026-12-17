@@ -1,0 +1,43 @@
+:root{
+  --bg:#fff5d8;--ink:#9d2514;--body:#523327;--surface:#fffbee;--foot:#f6e5b8;
+  --button:#b92912;--button-hover:#9e1b07;--btn-text:#fff7df;--accent:#a82b12;
+  --heading:Strong,Impact,sans-serif;--tracking:-.027em;--case:uppercase;--curve:40px
+}
+.wordmark b{font:bold italic 3.25rem/.93 Georgia,serif;letter-spacing:-.095em;color:#b62b12}
+.wordmark span{font:700 .84rem/1 var(--font);letter-spacing:.09em;align-self:end;margin:0 0 7px 2px}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:#ffedba}
+.hero-copy{padding:clamp(50px,6.4vw,100px) var(--pad);align-self:center}
+.hero h1{line-height:.83;letter-spacing:-.035em;font-size:clamp(4rem,9.35vw,11rem);color:#b42a13;margin-top:27px}
+.hero-copy p{max-width:32ch}
+.hero-visual{min-height:min(48vw,810px)}
+.hero-photo{position:absolute;inset:0}
+.roundel{position:absolute;right:7%;bottom:8%;background:#ffd03c;color:#63170b;width:clamp(96px,9.3vw,151px);aspect-ratio:1;border-radius:50%;transform:rotate(11deg);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;outline:2px dashed #81220f;outline-offset:-8px;line-height:1}
+.roundel b{font-family:Strong,Arial,sans-serif;font-size:clamp(2rem,3.3vw,3.7rem);letter-spacing:-.035em}
+.checker{height:28px;background:repeating-conic-gradient(#b62b12 0 25%,#fff3cc 0 50%) 0 0/28px 28px}
+.photo,.story-image,.principal,.ticket,.history,.checkout aside,.line img{border-radius:14px}
+.card-copy h3{font-size:clamp(2rem,2.9vw,3rem)}
+.card-copy p{max-width:38ch}
+.price{font-size:1.2rem}
+.auth-photo{order:2}
+.auth-photo:before{content:"";position:absolute;left:0;top:0;width:22px;bottom:0;background:repeating-conic-gradient(#b62b12 0 25%,#fff3cc 0 50%) 0 0/22px 22px;z-index:1}
+@media(max-width:990px){
+  .hero .links{gap:14px}
+  .hero h1{font-size:9.4vw}
+  .hero .cta{font-size:.92rem;padding-inline:18px}
+  .hero .under{font-size:.92rem}
+}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding:42px var(--pad) 35px}
+  .hero h1{font-size:min(20vw,7rem);margin-top:20px}
+  .hero-copy p{max-width:34ch}
+  .hero-visual{height:min(80vw,470px)}
+  .roundel{width:88px}
+  .checker{height:20px;background-size:20px 20px}
+  .wordmark b{font-size:2.55rem}
+  .wordmark span{font-size:.7rem}
+  .auth-photo{order:0}
+  .auth-photo:before{top:auto;width:100%;height:16px;background-size:16px 16px}
+  .photo img{aspect-ratio:1.08}
+}
+@media(max-width:370px){.hero .links{gap:8px 19px}.hero .under{gap:5px}.hero .cta{gap:6px;padding-inline:14px}}

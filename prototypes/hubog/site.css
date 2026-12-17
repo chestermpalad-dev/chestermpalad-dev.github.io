@@ -1,0 +1,44 @@
+:root{
+  --bg:#f6f5f0;--ink:#282c22;--body:#525348;--surface:#fffefa;--foot:#e9e7de;
+  --button:#343c2e;--button-hover:#181d16;--btn-text:#fff;--accent:#5a6147;
+  --weight:400;--tracking:-.066em;--pad:clamp(20px,5vw,100px)
+}
+.wordmark{font-weight:700;font-size:2.7rem;letter-spacing:-.095em}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:5.8vw;margin-top:clamp(20px,2.6vw,45px);align-items:stretch}
+.hero-copy{padding-block:clamp(16px,2.6vw,38px) 0;display:flex;align-items:start;flex-direction:column}
+.hero h1{font-size:clamp(5.6rem,10.3vw,11rem);letter-spacing:-.088em;line-height:.86;margin-left:-.045em;margin-top:clamp(24px,3.8vw,72px)}
+.hero-copy p{max-width:34ch;margin-block:26px}
+.hero-visual{min-height:min(47vw,760px)}
+.hero-photo{position:absolute;inset:0;object-position:50% 53%}
+.colophon{display:flex;width:100%;align-items:center;justify-content:space-between;margin-top:auto;padding-top:40px}
+.colophon:before{content:"";order:1;flex:1;margin:0 20px;height:1px;background:var(--border)}
+.colophon span{font:.86rem Mono,monospace}
+.colophon .under{order:2;border:0}
+.selection{margin-top:var(--space);border-top:1px solid var(--border)}
+.card-copy p{display:none}
+.card-copy{padding:21px 0 5px}
+.card-copy h3{font-size:clamp(1.85rem,2.4vw,2.6rem);line-height:1.05;margin-bottom:0}
+.price{border:0;padding-top:10px;font-weight:400}
+.story-image{order:2}
+.story h2{max-width:11ch}
+.story{grid-template-columns:.87fr 1.13fr}
+.principal{object-fit:contain}
+.auth-photo{order:2}
+.auth-copy h1{max-width:11ch}
+.history,.checkout aside{background:transparent}
+@media(max-width:940px){.hero h1{font-size:10.5vw}.hero-copy p{margin-block:20px}.hero{gap:4.4vw}}
+@media(max-width:760px){
+  .hero{display:flex;flex-direction:column;gap:26px}
+  .hero-copy{padding:0}
+  .hero h1{font-size:clamp(2.9rem,12.75vw,5rem);margin-top:14px;letter-spacing:-.07em;line-height:1}
+  .hero h1 br{display:none}
+  .hero h1{word-spacing:.06em}
+  .hero-copy p{margin-block:15px 20px}
+  .hero-visual{height:clamp(250px,86vw,480px)}
+  .colophon{padding-top:20px}
+  .story{grid-template-columns:1fr}
+  .story-image{order:0}
+  .auth-photo{order:0}
+  .wordmark{font-size:2.24rem}
+  .photo img{aspect-ratio:1}
+}

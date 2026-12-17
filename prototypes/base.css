@@ -1,0 +1,206 @@
+/* Shared layout rules. Each website supplies its own typography, covers and palette. */
+@font-face{font-family:Sans;src:url(../assets/fonts/dm-sans-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Sans;src:url(../assets/fonts/dm-sans-700.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Strong;src:url(../assets/fonts/barlow-condensed-700.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Poster;src:url(../assets/fonts/bebas-neue-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/dm-mono-400.woff) format("woff");font-weight:400;font-display:swap}
+*{box-sizing:border-box}
+:root{
+  --font:Sans,Arial,sans-serif;--heading:var(--font);--weight:700;--tracking:-.045em;--case:none;
+  --curve:0px;--pad:clamp(20px,5.4vw,105px);--space:clamp(44px,6.5vw,95px);
+  --border:color-mix(in srgb,var(--ink) 20%,transparent);
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--font);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{list-style:none;padding:0}
+img{display:block;width:100%;object-fit:cover}
+svg{display:block;flex:none}
+a{color:inherit;text-decoration:none;touch-action:manipulation}
+a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.skip{position:fixed;left:8px;top:8px;background:var(--ink);color:var(--bg);padding:12px 18px;z-index:5;transform:translateY(-160%)}
+.skip:focus{transform:none}
+h1,h2,h3{font-family:var(--heading);font-weight:var(--weight);text-transform:var(--case);letter-spacing:var(--tracking);line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(3rem,5.4vw,5.6rem)}
+h2{font-size:clamp(2.3rem,4vw,4.4rem)}
+h3{font-size:clamp(1.65rem,2.3vw,2.5rem)}
+p{color:var(--body);text-wrap:pretty}
+.wrap{width:min(100% - 2 * var(--pad),1420px);margin-inline:auto}
+.section{padding:var(--space) 0}
+.eyebrow{display:block;font:400 .81rem/1.45 Mono,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
+.eyebrow+h1,.eyebrow+h2{margin-top:15px}
+.prototype{position:relative;z-index:3;background:#141517;color:#ecebe7;font:400 .78rem/1.4 var(--font)}
+.prototype div,.fine,.section-head,.catalog-head,.price,.links,.bar,nav,.access,.account-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.prototype div{min-height:32px}
+.prototype span{color:#cfcfd1}
+.prototype a:hover,footer a:not(.wordmark):hover,.quiet:hover,.back:hover,.auth-alt a{text-decoration:underline;text-underline-offset:4px}
+.site-header{border-bottom:1px solid var(--border);position:relative;z-index:2}
+.bar{min-height:84px}
+.wordmark{display:inline-flex;align-items:center;white-space:nowrap;gap:9px;line-height:1.1;font-size:2.25rem;letter-spacing:-.07em;color:var(--ink)}
+nav,.access{gap:clamp(14px,2.15vw,36px);font-weight:700;font-size:.94rem;line-height:1.3}
+.bar a{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+nav a:hover,.access a:not(.nav-cta):hover,.bar [aria-current]{text-decoration:underline;text-underline-offset:6px}
+.cta,.nav-cta,.under{display:inline-flex;align-items:center;justify-content:center;gap:16px;font:bold 1rem/1.25 var(--font);min-height:48px}
+.cta,.nav-cta{padding:16px 24px;border-radius:var(--curve);background:var(--button);color:var(--btn-text);min-height:52px}
+.nav-cta{font-size:.94rem;padding:12px 20px;min-height:44px}
+.under{border-bottom:1px solid currentColor;gap:11px;min-height:38px}
+.links{justify-content:start;gap:26px;flex-wrap:wrap}
+.cta:focus-visible,.nav-cta:focus-visible{outline-color:var(--ink)}
+.cta:hover,.nav-cta:hover{background:var(--button-hover)}
+.under .arrow{width:18px}
+.hero-copy p{font-size:clamp(1.12rem,1.45vw,1.35rem);line-height:1.48;max-width:37ch;margin:24px 0 32px}
+.hero-copy h1{font-size:clamp(4rem,9vw,9.8rem)}
+.hero-visual{position:relative;isolation:isolate}
+.hero-photo{height:100%;width:100%}
+.selection{padding-block:var(--space)}
+.section-head{align-items:end;margin-bottom:36px}
+.catalog-head{align-items:end;padding-bottom:40px;margin-bottom:36px;border-bottom:1px solid var(--border)}
+.catalog-head p{max-width:45ch;font-size:1.1rem}
+.collection,.notes{display:grid;gap:clamp(18px,2.4vw,40px);grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{display:flex;min-width:0;flex-direction:column}
+.photo{overflow:hidden;background:var(--surface)}
+.photo img{aspect-ratio:1;object-fit:cover}
+.card-copy{padding:24px 0}
+.card-copy h3{margin:9px 0 12px}
+.price{padding-top:15px;border-top:1px solid var(--border);margin-top:auto;font-weight:700;font-size:1.08rem}
+@media(prefers-reduced-motion:no-preference){
+  .photo img,.arrow,.cta,.nav-cta{transition:transform .35s ease,background-color .25s ease}
+  .card:hover img{transform:scale(1.035)}
+  a:hover .arrow{transform:translateX(3px)}
+}
+.story,.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);align-items:center;gap:clamp(36px,6vw,110px)}
+.story{padding-bottom:var(--space)}
+.story-image{aspect-ratio:1.29}
+.story p,.detail>p:not(.muted){font-size:clamp(1.04rem,1.26vw,1.17rem);line-height:1.65;max-width:50ch;margin:22px 0 28px}
+.principal{aspect-ratio:1;max-height:680px}
+.detail h1{font-size:clamp(2.9rem,4.95vw,5.35rem)}
+.big-price{display:block;margin-top:20px;font-size:1.4rem;font-weight:400;letter-spacing:-.02em}
+.detail .cta{margin:28px 0 12px}
+.feature .detail .cta{margin:8px 0}
+.back{display:inline-flex;align-items:center;min-height:40px;margin-bottom:20px;font-weight:700;font-size:.95rem}
+.product .section,.booking{padding-top:clamp(18px,2.6vw,44px)}
+.notes{margin-top:var(--space);border-top:1px solid var(--border);padding-top:42px}
+.notes h2{font-size:clamp(1.8rem,2.6vw,2.7rem);margin-bottom:16px}
+.pairs>div{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid var(--border);gap:15px;padding:14px 0}
+.pairs>div:last-child{border-bottom:1px solid var(--border)}
+.pairs dt{color:var(--body)}
+.pairs dd{font-weight:bold;text-align:right}
+.muted,.hint{font-size:.92rem;color:var(--body);line-height:1.55}
+.hint{padding-top:16px}
+.auth{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - 116px)}
+.auth-photo{position:relative}
+.auth-photo img{position:absolute;inset:0;height:100%}
+.auth-copy{align-self:center;width:min(450px,100% - 2 * var(--pad));margin-inline:auto;padding-block:clamp(44px,6vw,96px)}
+.auth-copy h1{font-size:clamp(3rem,4.7vw,5rem);margin-bottom:18px}
+.fields{display:grid;gap:16px;margin:28px 0 24px}
+.field dt{font-weight:700;font-size:.94rem;margin-bottom:6px}
+.field dd{display:flex;align-items:center;background:var(--surface);border:1px solid var(--border);padding:12px 16px;color:var(--body);min-height:48px;border-radius:min(8px,var(--curve));overflow-wrap:anywhere}
+.auth-copy .cta,.checkout .cta{width:100%}
+.auth-alt{margin:18px 0 15px;text-align:center}
+.auth-alt a{font-weight:700;color:var(--ink)}
+.auth-copy .muted{text-align:center;font-size:.875rem}
+.checkout,.dashboard{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(28px,6.5vw,130px);margin-top:clamp(26px,4vw,60px)}
+.checkout aside,.history{background:var(--surface);padding:clamp(24px,3.15vw,50px);border:1px solid var(--border)}
+.choice>h2{font-size:clamp(2rem,2.5vw,2.8rem);margin:0 0 24px}
+.choice .pairs{margin-top:24px}
+.ticket{border:1px solid var(--border);padding:24px}
+.ticket h3{margin:9px 0;font-size:1.8rem}
+.line{display:grid;grid-template-columns:clamp(86px,9vw,130px) 1fr;gap:20px;align-items:center}
+.line img{aspect-ratio:1}
+.line h2{font-size:clamp(1.7rem,2.5vw,2.7rem);margin:6px 0 10px}
+.line:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.bill{margin:24px 0}
+.bill .pairs>div:last-child{font-size:1.15rem;border-bottom:0;padding-bottom:0}
+.bill .pairs>div:last-child dt{color:var(--ink);font-weight:bold}
+.quiet{display:block;width:fit-content;margin:15px auto 0;padding:4px;font-weight:bold}
+.dashboard{grid-template-columns:minmax(210px,.6fr) minmax(0,1.4fr)}
+.profile{display:flex;flex-direction:column;align-items:start}
+.avatar{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:var(--button);color:var(--btn-text);font-size:1.4rem;font-weight:bold}
+.profile h2{margin:18px 0 5px;font-size:2.3rem}
+.profile .under{margin-top:16px}
+.profile .quiet{margin:19px 0 0;padding-left:0}
+.account-heading{flex-wrap:wrap;margin-bottom:22px;font-size:.9rem;gap:10px}
+.progress{margin:30px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.progress li{font-size:.92rem;border-top:4px solid var(--border);padding-top:9px;color:var(--body)}
+.progress .done{border-color:var(--accent);color:var(--ink)}
+.history>p{margin-top:22px}
+/* Fragment links connect each review to its matching static account example. */
+.history{scroll-margin-top:clamp(40px,24vh,220px)}
+.history+.history:not(:target),.dashboard:has(.history:target) .history:not(:target){display:none}
+footer{background:var(--foot);border-top:1px solid var(--border)}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-block:58px}
+.foot>div{display:flex;flex-direction:column;align-items:start;gap:7px}
+.foot p{margin-top:10px}
+.foot strong{margin-bottom:6px}
+.fine{border-top:1px solid var(--border);padding:22px 0;font-size:.88rem;flex-wrap:wrap;color:var(--body)}
+@media(max-width:1040px){
+  .bar{min-height:76px}
+  .bar nav,.access{gap:16px}
+  .nav-cta{padding-inline:14px}
+  .auth-copy{width:min(440px,100% - 68px)}
+  .catalog-head p{max-width:37ch}
+}
+@media(max-width:940px){
+  .bar{display:grid;grid-template-columns:auto auto;gap:0;justify-content:space-between;padding-top:8px}
+  .bar nav{grid-column:1/-1;grid-row:2;justify-content:start;gap:24px}
+  .access{justify-content:end}
+  .catalog-head{display:grid;gap:20px}
+  .catalog-head p{max-width:55ch}
+  .line{grid-template-columns:80px 1fr;gap:14px}
+}
+@media(max-width:760px){
+  :root{--pad:clamp(18px,5vw,36px)}
+  .bar nav,.access{font-size:.9rem}
+  .access .nav-cta{display:none}
+  .wordmark{font-size:2rem}
+  .hero-copy p{font-size:1.08rem;margin:17px 0 24px}
+  .collection,.story,.split,.notes,.checkout,.dashboard,.auth{grid-template-columns:1fr}
+  .collection{gap:44px}
+  .story,.notes{gap:25px}
+  .section-head{margin-bottom:25px;align-items:start;flex-wrap:wrap;gap:8px 20px}
+  .section-head .under{font-size:.94rem}
+  .catalog-head{margin-bottom:25px;padding-bottom:25px}
+  .catalog-head p{font-size:1rem}
+  .card-copy{padding:17px 0}
+  .photo img{aspect-ratio:1.26}
+  .price{padding-top:11px}
+  .feature .principal{grid-row:1;aspect-ratio:1.35}
+  .auth{min-height:auto}
+  .auth-photo{height:clamp(145px,42vw,270px)}
+  .auth-copy{width:min(520px,100% - var(--pad) * 2);padding:35px 0 45px}
+  .choice>h2{font-size:1.8rem}
+  .checkout aside,.history{padding:clamp(17px,4.8vw,30px)}
+  .account-heading,.fine{gap:8px}
+  .progress li{font-size:.84rem;overflow-wrap:anywhere}
+  .profile{display:grid;grid-template-columns:auto 1fr;gap:3px 15px}
+  .profile h2,.profile .quiet,.profile .under{margin:0}
+  .profile h2{align-self:end;font-size:1.9rem}
+  .profile .avatar{grid-row:1/3}
+  .profile .under{display:none}
+  .profile .quiet{grid-column:2;margin-top:6px}
+  .profile p{overflow-wrap:anywhere}
+  .foot{padding:38px 0;grid-template-columns:1fr 1fr;gap:25px}
+  .foot>div:first-child{grid-column:1/-1}
+  .fine{align-items:start;flex-direction:column}
+  .pairs dt,.pairs dd{font-size:.96rem}
+  .links{gap:15px}
+}
+@media(max-width:440px){
+  .bar nav{justify-content:space-between;gap:8px;font-size:.85rem}
+  .access{gap:13px}
+  .links .cta{padding-inline:18px}
+  .line{grid-template-columns:68px 1fr;gap:12px}
+  .line h2{font-size:1.52rem}
+  .line .eyebrow{font-size:.7rem}
+  .eyebrow{font-size:.76rem}
+  .prototype{font-size:.73rem}
+  .detail h1,.booking h1,.account h1,.catalog h1,.auth h1{font-size:clamp(2.45rem,10vw,3rem)}
+  .auth-copy .cta{min-height:48px}
+}
+@media(max-width:360px){
+  .bar nav{font-size:.78rem}
+  .access{font-size:.82rem;gap:10px}
+  .prototype{font-size:.68rem}
+  .links .under{font-size:.91rem}
+  .section-head .under{font-size:.86rem}
+}
