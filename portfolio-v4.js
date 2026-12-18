@@ -408,37 +408,47 @@
   });
   const folders = [
     {
-      name: "freeCodeCamp",
-      dir: "freecodecamp",
-      items: [
-        fcc(
-          "responsive-web-design",
-          "Responsive Web Design",
-          "November 23, 2026",
-          "Building accessible pages with semantic HTML, responsive layouts, CSS Grid and Flexbox.",
-          2,
-        ),
-        fcc(
-          "front-end-development-libraries",
-          "Front-End Development Libraries",
-          "December 13, 2026",
-          "Building interactive interfaces with reusable components, state changes and event handling.",
-          2,
-        ),
-        fcc(
-          "relational-database",
-          "Relational Database",
-          "December 16, 2026",
-          "Designing PostgreSQL tables, writing SQL queries and using Bash scripts to work with relational data.",
-        ),
-        fcc(
-          "back-end-development-and-apis",
-          "Back-End Development and APIs",
-          "December 17, 2026",
-          "Building server-side applications and RESTful APIs using Node.js and Express.js.",
-        ),
-      ],
-    },
+  name: "freeCodeCamp",
+  dir: "freecodecamp",
+  items: [
+    fcc(
+      "responsive-web-design",
+      "Responsive Web Design",
+      "November 23, 2026",
+      "Building accessible pages with semantic HTML, responsive layouts, CSS Grid and Flexbox."
+    ),
+    fcc(
+      "javascript",
+      "JavaScript",
+      "November 25, 2026",
+      "Developing interactive applications using JavaScript, algorithms and programming fundamentals."
+    ),
+    fcc(
+      "front-end-development-libraries",
+      "Front-End Development Libraries",
+      "December 13, 2026",
+      "Building interactive interfaces with reusable components, state changes and event handling."
+    ),
+    fcc(
+      "python",
+      "Python",
+      "December 14, 2026",
+      "Applying Python programming fundamentals, data structures, algorithms and problem-solving techniques."
+    ),
+    fcc(
+      "relational-database",
+      "Relational Database",
+      "December 16, 2026",
+      "Designing PostgreSQL tables, writing SQL queries and using Bash scripts to work with relational data."
+    ),
+    fcc(
+      "back-end-development-and-apis",
+      "Back-End Development and APIs",
+      "December 17, 2026",
+      "Building server-side applications and RESTful APIs using Node.js and Express.js."
+    )
+  ]
+},
     {
       name: "HackerRank",
       dir: "hackerrank",
@@ -448,7 +458,6 @@
           "Angular (Basic)",
           "112BDA9C79C5",
           "Angular components, templates, data binding and services for building web interfaces.",
-          2,
         ),
         hr(
           "frontend-developer-react",
@@ -461,7 +470,6 @@
           "Java (Basic)",
           "A4579AD4BC63",
           "Java language fundamentals, classes, control flow and common data structures.",
-          2,
         ),
         hr(
           "javascript-basic",
@@ -474,14 +482,12 @@
           "Node.js (Basic)",
           "DFC5817FA07E",
           "Server-side JavaScript fundamentals, modules and asynchronous operations in Node.js.",
-          2,
         ),
         hr(
           "problem-solving-basic",
           "Problem Solving (Basic)",
           "7074AE44E130",
           "Breaking coding problems into steps and using arrays, strings and basic algorithms to solve them.",
-          2,
         ),
         hr(
           "problem-solving-intermediate",
@@ -494,7 +500,6 @@
           "React (Basic)",
           "C76BB4E64E9B",
           "Building components, passing props and updating the interface when state changes.",
-          2,
         ),
         hr(
           "rest-api-intermediate",
@@ -519,13 +524,54 @@
           "SQL (Basic)",
           "54ED027C3439",
           "Selecting, filtering and sorting records, joining tables and calculating aggregate values.",
-          2,
         ),
         hr(
           "sql-intermediate",
           "SQL (Intermediate)",
           "21E70BB71FD7",
           "Using multi-table joins, grouping and subqueries to answer questions about relational data.",
+        ),
+        hr(
+          "css-basic",
+          "CSS (Basic)",
+          "7F40058CE79D",
+          "Styling web pages using CSS selectors, layouts and responsive design.",
+        ),
+        hr(
+          "javascript-intermediate",
+          "JavaScript (Intermediate)",
+          "3CA801081FB8",
+          "Working with intermediate JavaScript concepts and asynchronous programming.",
+        ),
+        hr(
+          "node-js-intermediate",
+          "Node.js (Intermediate)",
+          "60F22B064F23",
+          "Applying intermediate server-side JavaScript and Node.js concepts.",
+        ),
+        hr(
+          "python-basic",
+          "Python (Basic)",
+          "3212ABC561F5",
+          "Applying Python programming fundamentals, functions and data structures.",
+        ),
+        hr(
+          "sql-advanced",
+          "SQL (Advanced)",
+          "B82A37ECAFE2",
+          "Working with advanced SQL queries and complex relational database operations.",
+        ),
+        hr(
+          "c-sharp-basic",
+          "C# (Basic)",
+          "268FEC8B26AF",
+          "Applying C# programming fundamentals and object-oriented programming concepts.",
+        ),
+        hr(
+          "angular-intermediate",
+          "Angular (Intermediate)",
+          "53C68068DA45",
+          "Developing Angular applications using intermediate framework concepts.",
         ),
       ],
     },
@@ -572,19 +618,9 @@
     c.slug +
     (i ? "-copy-" + (i + 1) : "") +
     ".png";
-  // Keep repeat scans accessible without inventing titles based on inconsistent PDF names.
+  // Display one copy of each registered certificate.
   for (const folder of folders) {
-    const unique = folder.items;
-    folder.items = unique
-      .map((c) => ({ ...c, copyIndex: 0 }))
-      .concat(
-        unique.flatMap((c) =>
-          Array.from({ length: c.copies - 1 }, (_, i) => ({
-            ...c,
-            copyIndex: i + 1,
-          })),
-        ),
-      );
+    folder.items = folder.items.map((c) => ({ ...c, copyIndex: 0 }));
   }
   const count = (f) => f.items.length + " certificates";
   folderList.innerHTML = folders
