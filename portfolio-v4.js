@@ -439,7 +439,6 @@
         ),
       ],
     },
-    ,
     {
       name: "HackerRank",
       dir: "hackerrank",
