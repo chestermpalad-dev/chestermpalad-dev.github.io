@@ -10,20 +10,25 @@ const CONFIG = {
   soundVolume: 0.13,
 };
 const ICONS = {
-  book:'<path d="M12 6c-2-2-6-2.5-10-1v14c4-1.5 8-1 10 1 2-2 6-2.5 10-1V5c-4-1.5-8-1-10 1v14Z"/>',
-  repeat:'<path d="M3 11a9 9 0 1 1 2.6 7M3 5v6h6"/>',
-  skip:'<path d="M5 5v14l11-7zM19 5v14"/>',
-  zap:'<path d="m14 2-11 12h8l-1 8 11-12h-8Z"/>',
-  zoom:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/>',
-  fit:'<path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>',
-  folder:'<path d="M3 18V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>',
-  screen:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M8 21h8"/>',
-  phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 19h2"/>',
-  upwork:'<path d="M2 6v6a3.5 3.5 0 1 0 7 0V6c2.3 6.5 5.5 10 9 10a4 4 0 1 0-4-4l-2 9" stroke-width="2.4"/>',
-  previous:'<path d="M15 5l-7 7 7 7"/>',
-  next:'<path d="M9 5l7 7-7 7"/>',
-  search:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
-  githubSolid:'<path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.2c-3.2.7-3.87-1.35-3.87-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.44-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.17a10.88 10.88 0 0 1 5.75 0c2.19-1.48 3.15-1.17 3.15-1.17.63 1.58.23 2.75.12 3.04a4.43 4.43 0 0 1 1.18 3.08c0 4.42-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.18c0 .31.2.66.79.55A11.5 11.5 0 0 0 12 .7Z"/>',
+  book: '<path d="M12 6c-2-2-6-2.5-10-1v14c4-1.5 8-1 10 1 2-2 6-2.5 10-1V5c-4-1.5-8-1-10 1v14Z"/>',
+  repeat: '<path d="M3 11a9 9 0 1 1 2.6 7M3 5v6h6"/>',
+  skip: '<path d="M5 5v14l11-7zM19 5v14"/>',
+  zap: '<path d="m14 2-11 12h8l-1 8 11-12h-8Z"/>',
+  zoom: '<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/>',
+  fit: '<path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>',
+  folder:
+    '<path d="M3 18V6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>',
+  screen:
+    '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M8 21h8"/>',
+  phone:
+    '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 19h2"/>',
+  upwork:
+    '<path d="M2 6v6a3.5 3.5 0 1 0 7 0V6c2.3 6.5 5.5 10 9 10a4 4 0 1 0-4-4l-2 9" stroke-width="2.4"/>',
+  previous: '<path d="M15 5l-7 7 7 7"/>',
+  next: '<path d="M9 5l7 7-7 7"/>',
+  search: '<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
+  githubSolid:
+    '<path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.2c-3.2.7-3.87-1.35-3.87-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.27-5.23-5.68 0-1.25.44-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.17a10.88 10.88 0 0 1 5.75 0c2.19-1.48 3.15-1.17 3.15-1.17.63 1.58.23 2.75.12 3.04a4.43 4.43 0 0 1 1.18 3.08c0 4.42-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.18c0 .31.2.66.79.55A11.5 11.5 0 0 0 12 .7Z"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/>',
   moon: '<path d="M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4Z"/>',
   "volume-off": '<path d="M11 5 6 9H3v6h3l5 4V5Zm5 4 5 6m0-6-5 6"/>',
@@ -126,34 +131,34 @@ const stack = [
   },
 ];
 const techLogoFiles = {
-  "HTML5": "html.png",
-  "CSS3": "css.png",
-  "JavaScript": "javascript.png",
-  "TypeScript": "typescript.png",
+  HTML5: "html.png",
+  CSS3: "css.png",
+  JavaScript: "javascript.png",
+  TypeScript: "typescript.png",
   "React.js": "react.png",
   "Tailwind CSS": "tailwind.png",
   "Next.js": "nextjs.png",
   "Node.js": "nodejs.png",
   "Express.js": "express.png",
-  "Python": "python.png",
-  "FastAPI": "fastapi.png",
+  Python: "python.png",
+  FastAPI: "fastapi.png",
   "REST APIs": "restapi.png",
-  "MySQL": "mysql.png",
-  "PostgreSQL": "postgresql.png",
-  "MariaDB": "mariadb.png",
-  "Supabase": "supabase.png",
-  "Figma": "figma.png",
+  MySQL: "mysql.png",
+  PostgreSQL: "postgresql.png",
+  MariaDB: "mariadb.png",
+  Supabase: "supabase.png",
+  Figma: "figma.png",
   "Google APIs": "googleapi.png",
-  "AssemblyAI": "assemblyai.png",
+  AssemblyAI: "assemblyai.png",
   "OpenAI API": "openai.png",
-  "Git": "git.png",
-  "GitHub": "github.png",
-  "Docker": "docker.png",
-  "Linux": "linux.png",
-  "AWS": "aws.png",
-  "Vercel": "vercel.png",
+  Git: "git.png",
+  GitHub: "github.png",
+  Docker: "docker.png",
+  Linux: "linux.png",
+  AWS: "aws.png",
+  Vercel: "vercel.png",
   "GitHub Actions": "githubactions.png",
-  "PM2": "pm2.png",
+  PM2: "pm2.png",
 };
 
 renderIcons();
@@ -193,34 +198,51 @@ nav
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && nav.classList.contains("open")) {
     setMenu(false);
-    menu.focus({preventScroll:true});
+    menu.focus({ preventScroll: true });
   }
 });
 const motion = matchMedia("(prefers-reduced-motion: reduce)");
-document.addEventListener("click",event=>{
-  const path=event.composedPath();
-  if(!path.includes(menu) && !path.includes(nav) && nav.classList.contains("open")) setMenu(false);
+document.addEventListener("click", (event) => {
+  const path = event.composedPath();
+  if (
+    !path.includes(menu) &&
+    !path.includes(nav) &&
+    nav.classList.contains("open")
+  )
+    setMenu(false);
 });
-matchMedia("(max-width:790px)").addEventListener("change",()=>setMenu(false));
-const navLinks=Array.from(nav.querySelectorAll("a"));
-const sections=navLinks.map(link=>document.querySelector(link.hash));
-let navFrame=0, current=-1;
-function highlightNav(){
-  navFrame=0;
-  let selected=0;
-  sections.forEach((s,i)=>{ if(s.getBoundingClientRect().top<=window.innerHeight*.32) selected=i; });
-  if(scrollY + innerHeight >= document.documentElement.scrollHeight - 3) selected=sections.length-1;
-  if(selected===current)return;
-  current=selected;
-  navLinks.forEach((a,i)=>i===selected?a.setAttribute("aria-current","location"):a.removeAttribute("aria-current"));
+matchMedia("(max-width:790px)").addEventListener("change", () =>
+  setMenu(false),
+);
+const navLinks = Array.from(nav.querySelectorAll("a"));
+const sections = navLinks.map((link) => document.querySelector(link.hash));
+let navFrame = 0,
+  current = -1;
+function highlightNav() {
+  navFrame = 0;
+  let selected = 0;
+  sections.forEach((s, i) => {
+    if (s.getBoundingClientRect().top <= window.innerHeight * 0.32)
+      selected = i;
+  });
+  if (scrollY + innerHeight >= document.documentElement.scrollHeight - 3)
+    selected = sections.length - 1;
+  if (selected === current) return;
+  current = selected;
+  navLinks.forEach((a, i) =>
+    i === selected
+      ? a.setAttribute("aria-current", "location")
+      : a.removeAttribute("aria-current"),
+  );
 }
 function queueNavHighlight() {
-  if (!navFrame) navFrame=requestAnimationFrame(highlightNav);
+  if (!navFrame) navFrame = requestAnimationFrame(highlightNav);
 }
-for(const type of ["scroll","resize","pageshow","scrollend"])addEventListener(type,queueNavHighlight,{passive:true});
+for (const type of ["scroll", "resize", "pageshow", "scrollend"])
+  addEventListener(type, queueNavHighlight, { passive: true });
 if ("ResizeObserver" in window) {
   const sectionObserver = new ResizeObserver(queueNavHighlight);
-  sections.forEach(s=>sectionObserver.observe(s));
+  sections.forEach((s) => sectionObserver.observe(s));
 }
 highlightNav();
 let toastTimer;
@@ -231,150 +253,140 @@ function toast(message) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
 }
-// Original synthesized ambient sound. No audio files, streaming or third-party music.
-// Off on every visit; audio only starts after a deliberate visitor click.
-let audio,
-  master,
-  notes = [],
-  soundOn = false,
-  soundBusy = false;
+// Ambient MP3 playback
+const ambientAudio = new Audio();
+ambientAudio.preload = "none";
+ambientAudio.src = "assets/audio/ambient.mp3";
+ambientAudio.loop = true;
+ambientAudio.volume = CONFIG.soundVolume;
+
+let soundOn = false;
+let soundBusy = false;
 const soundButton = document.getElementById("sound-toggle");
-async function startSound() {
-  const AudioContext = window.AudioContext || window.webkitAudioContext;
-  if (!AudioContext) throw new Error("Audio is unsupported");
-  if (!audio || audio.state === "closed") {
-    audio = new AudioContext();
-    master = audio.createGain();
-    master.gain.value = 0;
-    master.connect(audio.destination);
-    const lowpass = audio.createBiquadFilter();
-    lowpass.type = "lowpass";
-    lowpass.frequency.value = 700;
-    lowpass.Q.value = 0.35;
-    lowpass.connect(master);
-    const frequencies = [130.813, 196, 261.626, 329.628];
-    frequencies.forEach((f, i) => {
-      const osc = audio.createOscillator();
-      const level = audio.createGain();
-      osc.type = i === 0 ? "sine" : "triangle";
-      osc.frequency.value = f;
-      level.gain.value = 0.12 / (1 + i * 0.25);
-      const lfo = audio.createOscillator();
-      const depth = audio.createGain();
-      lfo.frequency.value = 0.11 + i * 0.035;
-      depth.gain.value = 0.035;
-      lfo.connect(depth);
-      depth.connect(level.gain);
-      osc.connect(level);
-      level.connect(lowpass);
-      osc.start();
-      lfo.start();
-      notes.push(osc, lfo);
-    });
-  }
-  await audio.resume();
-  master.gain.cancelScheduledValues(audio.currentTime);
-  master.gain.setTargetAtTime(CONFIG.soundVolume, audio.currentTime, 0.2);
-}
+
 function paintSound() {
   soundButton.innerHTML = icon(soundOn ? "volume" : "volume-off");
+
   soundButton.setAttribute("aria-pressed", String(soundOn));
+
   soundButton.setAttribute(
     "aria-label",
-    soundOn ? "Disable sound" : "Enable sound",
+    soundOn ? "Disable sound" : "Enable sound"
   );
 }
-async function disableSound() {
+
+function disableSound() {
   soundOn = false;
+  ambientAudio.pause();
   paintSound();
-  if (audio && master) {
-    master.gain.setValueAtTime(0, audio.currentTime);
-    await audio.suspend().catch(() => {});
-  }
 }
+
 soundButton.addEventListener("click", async () => {
   if (soundBusy) return;
   soundBusy = true;
+
   try {
     if (soundOn) {
-      await disableSound();
+      disableSound();
       toast("Ambient sound off");
     } else {
-      await startSound();
+      await ambientAudio.play();
       soundOn = true;
+
+      if (document.hidden) {
+        ambientAudio.pause();
+      }
+
       paintSound();
       toast("Ambient sound on");
     }
-  } catch (e) {
-    await disableSound();
-    toast("Sound is unavailable in this browser");
+  } catch (error) {
+    disableSound();
+    console.warn("Ambient audio playback failed:", error);
+    toast("Ambient sound could not be played");
   } finally {
     soundBusy = false;
   }
 });
+
 document.addEventListener("visibilitychange", () => {
-  if (!audio || !soundOn) return;
-  if (document.hidden) audio.suspend().catch(() => {});
-  else audio.resume().catch(() => disableSound());
+  if (!soundOn) return;
+
+  if (document.hidden) {
+    ambientAudio.pause();
+  } else {
+    ambientAudio.play().catch((error) => {
+      if (!soundOn || document.hidden) return;
+
+      disableSound();
+      console.warn("Ambient audio could not resume:", error);
+    });
+  }
 });
-document.getElementById('year').textContent = new Date().getFullYear();
-document.getElementById('copy-email').addEventListener('click',async()=>{
-  try {await navigator.clipboard.writeText(CONFIG.email);toast('Email address copied');}
-  catch{
-    const range=document.createRange();range.selectNodeContents(document.querySelector('.email-row a'));
-    const s=getSelection();s.removeAllRanges();s.addRange(range);
-    toast('Email selected. Use Copy to save it.');
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("copy-email").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(CONFIG.email);
+    toast("Email address copied");
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(document.querySelector(".email-row a"));
+    const s = getSelection();
+    s.removeAllRanges();
+    s.addRange(range);
+    toast("Email selected. Use Copy to save it.");
   }
 });
 (() => {
-  const CONTACT_ENDPOINT=CONFIG.contactEndpoint;
-  if (CONTACT_ENDPOINT) document.querySelector('#contact-form button').textContent='Send message';
-const form = document.getElementById("contact-form"),
-  status = document.getElementById("form-status");
-const hasEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(CONFIG.email);
-let endpoint = null;
-try {
-  const u = new URL(CONTACT_ENDPOINT);
-  if (u.protocol === "https:") endpoint = u.href;
-} catch {}
-status.textContent = endpoint
-  ? "Your message will be submitted directly."
-  : hasEmail
-    ? "Opens your email app with a prepared message."
-    : "Contact email not configured yet. Please use GitHub for now.";
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const data = new FormData(form);
-  if (endpoint) {
-    const submit = form.querySelector("[type=submit]");
-    submit.disabled = true;
-    status.textContent = "Sending…";
-    try {
-      const res = await fetch(endpoint, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-      if (!res.ok) throw new Error("Send failed");
-      status.textContent = "Message sent successfully.";
-      form.reset();
-    } catch {
-      status.textContent =
-        "Unable to send. Please try again or contact me via GitHub.";
-    } finally {
-      submit.disabled = false;
+  const CONTACT_ENDPOINT = CONFIG.contactEndpoint;
+  if (CONTACT_ENDPOINT)
+    document.querySelector("#contact-form button").textContent = "Send message";
+  const form = document.getElementById("contact-form"),
+    status = document.getElementById("form-status");
+  const hasEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(CONFIG.email);
+  let endpoint = null;
+  try {
+    const u = new URL(CONTACT_ENDPOINT);
+    if (u.protocol === "https:") endpoint = u.href;
+  } catch {}
+  status.textContent = endpoint
+    ? "Your message will be submitted directly."
+    : hasEmail
+      ? "Opens your email app with a prepared message."
+      : "Contact email not configured yet. Please use GitHub for now.";
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    if (endpoint) {
+      const submit = form.querySelector("[type=submit]");
+      submit.disabled = true;
+      status.textContent = "Sending…";
+      try {
+        const res = await fetch(endpoint, {
+          method: "POST",
+          body: data,
+          headers: { Accept: "application/json" },
+        });
+        if (!res.ok) throw new Error("Send failed");
+        status.textContent = "Message sent successfully.";
+        form.reset();
+      } catch {
+        status.textContent =
+          "Unable to send. Please try again or contact me via GitHub.";
+      } finally {
+        submit.disabled = false;
+      }
+      return;
     }
-    return;
-  }
-  if (!hasEmail) {
-    status.textContent = "Email not configured. Please contact me via GitHub.";
-    return;
-  }
-  const subject = String(data.get("subject")).replace(/[\r\n]/g, " ");
-  const message = `Name: ${data.get("name")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`;
-  location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
-  status.textContent =
-    "Your email app should open. Review and send the message there.";
-});
-
+    if (!hasEmail) {
+      status.textContent =
+        "Email not configured. Please contact me via GitHub.";
+      return;
+    }
+    const subject = String(data.get("subject")).replace(/[\r\n]/g, " ");
+    const message = `Name: ${data.get("name")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`;
+    location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+    status.textContent =
+      "Your email app should open. Review and send the message there.";
+  });
 })();
