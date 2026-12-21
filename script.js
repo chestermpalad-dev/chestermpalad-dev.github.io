@@ -10,6 +10,9 @@ const CONFIG = {
   soundVolume: 0.13,
 };
 const ICONS = {
+  cloud: '<path d="M7 19h11a4.5 4.5 0 0 0 .6-9A7 7 0 0 0 5 8.5 5.5 5.5 0 0 0 7 19Z"/>',
+  key: '<circle cx="16" cy="8" r="5"/><path d="m12 12-9 9v-5l6-6M6 18l2 2"/>',
+  check: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="m7 12 3 3 7-7"/>',
   book: '<path d="M12 6c-2-2-6-2.5-10-1v14c4-1.5 8-1 10 1 2-2 6-2.5 10-1V5c-4-1.5-8-1-10 1v14Z"/>',
   repeat: '<path d="M3 11a9 9 0 1 1 2.6 7M3 5v6h6"/>',
   skip: '<path d="M5 5v14l11-7zM19 5v14"/>',
@@ -72,70 +75,48 @@ function renderIcons(root = document) {
 }
 const stack = [
   {
-    title: "Front-end development",
-    icon: "layout",
-    items: [
-      ["HTML5", "H5", "#b94c24"],
-      ["CSS3", "CSS", "#235ba5"],
-      ["JavaScript", "JS", "#e8c92d", "#202020"],
-      ["TypeScript", "TS", "#3178c6"],
-      ["React.js", "⚛", "#265b69"],
-      ["Tailwind CSS", "TW", "#187b90"],
-      ["Next.js", "N", "#333"],
-    ],
+    title: "Front end",
+    items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Vite"],
   },
   {
-    title: "Back-end development",
-    icon: "code",
-    items: [
-      ["Node.js", "N", "#427b39"],
-      ["Express.js", "Ex", "#434843"],
-      ["Python", "Py", "#32658e"],
-      ["FastAPI", "FA", "#087d70"],
-      ["REST APIs", "API", "#61518d"],
-    ],
+    title: "Back end",
+    items: ["Node.js", "Express.js", "Python", "FastAPI", "REST APIs", "Cloudflare Workers"],
   },
   {
     title: "Databases",
-    icon: "database",
-    items: [
-      ["MySQL", "My", "#346b85"],
-      ["PostgreSQL", "PG", "#385a8a"],
-      ["MariaDB", "Ma", "#815d49"],
-      ["Supabase", "S", "#18835b"],
-    ],
+    items: ["MySQL", "PostgreSQL", "MariaDB", "Supabase", "SQLite", "libSQL", "Cloudflare D1"],
+  },
+  {
+    title: "Authentication & security",
+    items: ["JWT", "NextAuth.js", "Google OAuth 2.0", "Role-based access (RBAC)", "Two-factor auth"],
+  },
+  {
+    title: "AI & NLP",
+    items: ["AssemblyAI", "OpenAI API", "spaCy", "TF-IDF"],
+  },
+  {
+    title: "Cloud & DevOps",
+    items: ["Vercel", "AWS", "Docker", "Linux", "GitHub Actions", "PM2"],
   },
   {
     title: "Tools & integrations",
-    icon: "layers",
-    items: [
-      ["Figma", "Fi", "#ad4c7c"],
-      ["Google APIs", "G", "#3064b6"],
-      ["AssemblyAI", "AA", "#5555ad"],
-      ["OpenAI API", "AI", "#385c50"],
-    ],
-  },
-  {
-    title: "Development & operations",
-    icon: "activity",
-    items: [
-      ["Git", "Git", "#b94c32"],
-      ["GitHub", "GH", "#404842"],
-      ["Docker", "D", "#2275b6"],
-      ["Linux", "Lx", "#705a26"],
-      ["AWS", "AWS", "#875b1d"],
-      ["Vercel", "▲", "#333"],
-      ["GitHub Actions", "GA", "#315fa9"],
-      ["PM2", "PM", "#536c8b"],
-    ],
+    items: ["Git", "GitHub", "Figma", "Google APIs", "WebSockets", "Zod"],
   },
 ];
+// Fallback symbols use the same icon set as the navigation.
+const techSymbols = {
+  Vite: "zap", "Cloudflare Workers": "cloud", SQLite: "database",
+  libSQL: "database", "Cloudflare D1": "database", JWT: "key",
+  "NextAuth.js": "key", "Google OAuth 2.0": "key",
+  "Role-based access (RBAC)": "layers", "Two-factor auth": "phone",
+  spaCy: "book", "TF-IDF": "search", WebSockets: "activity", Zod: "check",
+};
 const techLogoFiles = {
   HTML5: "html.png",
   CSS3: "css.png",
   JavaScript: "javascript.png",
   TypeScript: "typescript.png",
-  "React.js": "react.png",
+  React: "react.png",
   "Tailwind CSS": "tailwind.png",
   "Next.js": "nextjs.png",
   "Node.js": "nodejs.png",

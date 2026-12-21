@@ -8,122 +8,106 @@
       file: "TheSync",
       art: "sync",
       category: "Capstone · CSTC Sariaya",
-      intro:
-        "A research defense workspace that connects manuscripts, recorded discussions and revisions. Students and panelists can follow each comment through to verification.",
-      tech: [
-        "Node.js",
-        "MySQL",
-        "Python",
-        "AssemblyAI",
-        "Express.js",
-        "FastAPI",
-        "spaCy",
-        "TF-IDF",
-        "Google Drive API",
-        "JavaScript",
-        "HTML5",
-        "CSS3",
-      ],
-      challenge:
-        "After a defense, a student needs to know what to change, who suggested it and whether the panel accepted the revision. When recordings and manuscript notes live in different places, that history is hard to follow.",
-      role: "I built the web application and connected the defense workflow to a transcription and language processing pipeline. I separated access for students, panelists and chairpersons, including department-level permissions.",
+      intro: "Students can trace a requested revision back to the panel discussion. Reviewers can compare the revised manuscript with the original feedback.",
+      tech: ["Node.js", "MySQL", "Python", "AssemblyAI", "Express.js", "FastAPI", "spaCy", "TF-IDF", "Google Drive API", "JavaScript", "HTML5", "CSS3"],
+      challenge: "After a defense, a student needs to know what to change, who suggested it and whether the panel accepted the revision. When recordings and manuscript notes live in different places, that history is hard to follow.",
+      role: "I built the submission and review workflow, including separate permissions for students, panelists and chairpersons. I deployed the Node.js application on Ubuntu with PM2.",
+      architecture: "The Express API stores defense records in MySQL and links them to manuscripts in Google Drive. A Python service uses FastAPI, spaCy and TF-IDF to process AssemblyAI transcripts.",
+      technical: "Speakers can talk over each other. I kept the recording alongside each suggested revision so reviewers can check the wording before verifying a change.",
       steps: [
         "Before the defense, a research group submits its manuscript through Google Drive. The chairperson schedules the session and assigns the panel.",
         "During the session, panelists can annotate the manuscript and record comments. The system saves the discussion with the defense record.",
         "AssemblyAI separates speakers in the transcript. A Python service extracts key concepts and suggests revision items for review.",
-        "Students mark revisions complete. A panelist or chairperson checks the updated manuscript and verifies each item.",
+        "Students mark revisions complete. A panelist or chairperson checks the updated manuscript and verifies each item."
       ],
-      decision:
-        "The recording stays available alongside the suggested checklist. A reviewer can return to the original discussion when a transcript is ambiguous, and only a reviewer can verify the change.",
+      decision: "I separated completion from verification. A student marks the revision complete, then a panelist checks the updated manuscript before accepting it.",
       link: ["Visit website", "https://thesyncsystem.online/", "layout"],
     },
     {
-      name: "Veylnook",
-      file: "Veylnook",
-      art: "vault",
-      category: "Independent · Productivity",
-      intro:
-        "Save a reference once, then find it by title, tag or collection from any device.",
-      tech: ["React", "Tailwind CSS", "Supabase", "JavaScript", "PostgreSQL"],
-      challenge:
-        "A useful reference can be hard to find again when it is buried in open tabs or saved in a different browser. I wanted a library that I could search from a phone or laptop.",
-      role: "I built the React interface and connected the bookmark collection to Supabase authentication and storage. I used Tailwind CSS to keep browsing and saving links comfortable on smaller screens.",
+      name: "Bilynzo",
+      file: "Bilynzo",
+      art: "market",
+      category: "Independent · Marketplace",
+      intro: "A marketplace for Filipino sellers. Shoppers can compare listings and place orders, while sellers manage stock and track fulfillment.",
+      tech: ["Next.js", "TypeScript", "libSQL", "React", "NextAuth.js", "Google OAuth 2.0", "SQLite", "Zod", "Vercel"],
+      challenge: "Shoppers can leave an item in their cart while a seller changes its price or another buyer places an order. Checkout needs to use the latest listing.",
+      role: "I built the storefront and seller dashboard, added Google sign-in and connected checkout to the product catalog.",
+      architecture: "The React storefront sends cart and order requests to a Next.js route. NextAuth.js identifies the user, Zod validates the request and the server writes orders to a SQLite-compatible database through libSQL.",
+      technical: "Two customers can try to buy the last unit at the same time. Checkout checks the listing version when updating stock. If the version has changed, the shopper is prompted to refresh and try again.",
       steps: [
-        "Sign in to open a personal collection of bookmarks.",
-        "Save a URL with a meaningful title, choose a collection and add tags.",
-        "Use search, tags or favorites to narrow the list and return to the original page.",
+        "Browse categories and open a listing to review the product and price.",
+        "Add items to the cart and review the order at checkout.",
+        "Use the seller dashboard to manage listings and follow incoming orders."
       ],
-      decision:
-        "Collections give a link a home, while tags let it belong to several topics. A useful API reference can appear in both a project collection and a search for authentication.",
-      link: ["Visit website", "https://veylnook.vercel.app/", "layout"],
+      decision: "I separated the seller and administrator tools from the storefront so shoppers can focus on products while sellers have a dedicated place to manage orders.",
+      link: ["Visit website", "https://bilynzo.vercel.app/", "layout"],
     },
     {
       name: "ResolveNest",
       file: "ResolveNest",
       art: "nest",
       category: "Independent · Customer support",
-      intro:
-        "A shared support inbox where teams can assign tickets, keep internal notes and review suggested replies before contacting a customer.",
-      tech: ["JavaScript", "Node.js", "PostgreSQL", "REST APIs", "TOTP"],
-      challenge:
-        "When a support request changes hands, the next agent needs the customer’s history, the steps already taken and a clear owner for the next reply.",
+      intro: "A shared support inbox where teams can assign tickets, keep internal notes and review suggested replies before contacting a customer.",
+      tech: ["Node.js", "PostgreSQL", "REST APIs", "JavaScript", "TOTP"],
+      challenge: "When a support request changes hands, the next agent needs the customer’s history, the steps already taken and a clear owner for the next reply.",
       role: "I worked on the ticket queue, workspace access and account security. I also built an assisted drafting flow that lets the agent review and edit a suggestion before sending it.",
+      architecture: "The JavaScript inbox calls a Node.js REST API. PostgreSQL stores tickets and their conversation history. Agents review suggested replies in an editor before sending them.",
+      technical: "A private note belongs to the team handling the request. The app checks workspace membership and role before allowing an agent to access tickets and notes.",
       steps: [
         "Organize incoming tickets by priority, status and assignee.",
         "Review the conversation and leave private notes for other agents in the workspace.",
         "Consult knowledge base articles, edit a suggested response and send the approved reply.",
-        "Track ticket changes and account activity for later review.",
+        "Track ticket changes and account activity for later review."
       ],
-      decision:
-        "The workspace boundary matters at every step. Membership and roles determine who can see or change a ticket. Two-factor authentication adds a second check at sign-in.",
-      link: [
-        "Visit website",
-        "https://resolvenest-chestermpalad.vercel.app/",
-        "layout",
-      ],
-    },
-    {
-      name: "Bilynzo",
-      file: "Bilynzo",
-      art: "vault",
-      category: "Independent · Marketplace",
-      intro: "A Philippine marketplace where shoppers can browse local listings and sellers can manage products and orders.",
-      tech: ["Next.js", "React", "TypeScript", "NextAuth", "libSQL"],
-      challenge: "A shopper wants to compare products quickly. A seller needs to know which orders need attention. How can both use the same marketplace comfortably on a phone?",
-      role: "I built the responsive storefront, connected listings and orders to a SQLite-compatible database, and added Google sign-in with NextAuth.",
-      steps: [
-        "Browse categories and open a listing to review the product and price.",
-        "Add items to the cart and review the order at checkout.",
-        "Use the seller dashboard to manage listings and follow incoming orders.",
-      ],
-      decision: "I separated the seller and administrator tools from the storefront so shoppers can focus on products while sellers have a dedicated place to manage orders.",
-      link: ["Visit website", "https://bilynzo.vercel.app/", "layout"],
+      decision: "I kept internal notes separate from customer replies. Agents can leave context for a teammate and edit an AI draft before sending it to the customer.",
+      link: ["Visit website", "https://resolvenest-chestermpalad.vercel.app/", "layout"],
     },
     {
       name: "RiChes",
       file: "RiChes",
-      art: "nest",
+      art: "planner",
       category: "Independent · Personal planning",
-      intro: "A planner for mapping out goals, scheduling milestones and tracking expenses, with a shared space for two.",
-      tech: ["React", "TypeScript", "Cloudflare Workers", "Cloudflare D1"],
+      intro: "A personal planner for goals, milestones and expenses, with a shared calendar for two people.",
+      tech: ["React", "Cloudflare Workers", "Cloudflare D1", "TypeScript", "Vite", "Google OAuth 2.0", "Zod"],
       challenge: "A goal like saving for a trip involves a deadline, smaller tasks and a budget. Keeping those details in separate apps makes it easy to lose track of the next step.",
       role: "I built the goal roadmaps, calendar and budget tracker in React and connected them to a Cloudflare Workers backend with D1 storage.",
+      architecture: "A React and TypeScript interface calls a Cloudflare Worker. The Worker handles Google sign-in and saves personal plans and shared events in separate D1 records.",
+      technical: "When two people edit the same calendar, an older tab can overwrite a newer plan. The Worker checks the saved version on each update and asks the editor to review changes if the versions differ.",
       steps: [
         "Break a goal into milestones and plan when to work on them.",
         "Review upcoming dates on the calendar and record expenses in the budget tracker.",
-        "Invite a partner to plan shared goals together.",
+        "Invite a partner and add events to your shared calendar."
       ],
-      decision: "I made partner planning optional so someone can start with a personal roadmap and invite a partner when they have a goal in common.",
+      decision: "Only shared events belong to the pair. Two people can plan a trip together while keeping their everyday expenses private.",
       link: ["Visit website", "https://riches.chesterpalad-dev.workers.dev/", "layout"],
+    },
+    {
+      name: "Veylnook",
+      file: "Veylnook",
+      art: "vault",
+      category: "Independent · Productivity",
+      intro: "Save a reference once, then find it by title, tag or collection from any device.",
+      tech: ["React", "Supabase Auth", "PostgreSQL", "JavaScript", "Tailwind CSS", "Vite", "Vercel"],
+      challenge: "A useful reference can be hard to find again when it is buried in open tabs or saved in a different browser. I wanted a library that I could search from a phone or laptop.",
+      role: "I built the responsive library with React and Tailwind CSS. I added sign-in through Supabase Auth and built search and filters for saved links.",
+      architecture: "The React app uses Supabase Auth for sign-in. Each bookmark in PostgreSQL stores its owner, URL, collection, tags and favorite status.",
+      technical: "Two people may save the same URL. A database constraint prevents duplicate URLs within one account, while row-level security limits each person to their own bookmarks.",
+      steps: [
+        "Sign in to open a personal collection of bookmarks.",
+        "Save a URL with a meaningful title, choose a collection and add tags.",
+        "Use search, tags or favorites to narrow the list and return to the original page."
+      ],
+      decision: "Collections give a link a home, while tags let it belong to several topics. A useful API reference can appear in both a project collection and a search for authentication.",
+      link: ["Visit website", "https://veylnook.vercel.app/", "layout"],
     },
   ];
   const tags = (items) =>
     '<div class="tags">' +
     items.map((t) => "<span>" + t + "</span>").join("") +
     "</div>";
-  const link = (entry, css = "inline-link") =>
+  const link = (entry, css = "inline-link", projectName = "") =>
     entry
-      ? `<a href="${entry[1]}" target="_blank" rel="noopener noreferrer" class="${css}">${icon(entry[2])}${entry[0]}</a>`
+      ? `<a href="${entry[1]}" target="_blank" rel="noopener noreferrer" class="${css}"${projectName ? ` aria-label="${entry[0]} for ${projectName}"` : ""}>${icon(entry[2])}${entry[0]}</a>`
       : "";
   const screen = (project, device) =>
     "assets/" + project.file + device + ".png";
@@ -177,7 +161,10 @@
       </button>
       <div class="project-content">
         <span class="meta">${p.category}</span><h4>${p.name}</h4><p>${p.intro}</p>
-        <div class="project-end"><button class="btn" aria-label="Full details for ${p.name}" type="button" ${action}>${icon("book")}Full details</button></div>
+        ${tags(folder.concepts ? ["HTML5", "CSS3", ...p.tech] : p.tech.slice(0, 3))}
+        <div class="project-end"><button class="btn" aria-label="Full details for ${p.name}" type="button" ${action}>${icon("book")}Full details</button>
+          ${folder.concepts ? "" : link([p.link[0], p.link[1], "arrow-up-right"], "inline-link", p.name)}
+        </div>
       </div>
     </article>`;
   }
@@ -253,30 +240,17 @@
     });
   });
 
-  const groups = stack.concat([
-    {
-      title: "Application techniques",
-      items: [
-        ["WebSockets", "activity"],
-        ["JWT", "code"],
-        ["Two-factor auth", "phone"],
-        ["Role-based access", "layers"],
-        ["spaCy", "book"],
-        ["TF-IDF", "database"],
-      ],
-    },
-  ]);
-  byId("stack").innerHTML = groups
+  byId("stack").innerHTML = stack
     .map(
       (s) => `
     <article class="tool-group"><h3>${s.title}</h3>
     <div class="tools">${s.items
       .map(
-        ([name, glyph]) =>
+        (name) =>
           `<div class="tool">${
             techLogoFiles[name]
               ? `<img src="assets/logos/${techLogoFiles[name]}" alt="" loading="lazy" width="34" height="34">`
-              : `<span>${icon(glyph)}</span>`
+              : `<span aria-hidden="true">${icon(techSymbols[name] || "code")}</span>`
           }${name}</div>`,
       )
       .join("")}</div></article>`,
@@ -367,6 +341,8 @@
       <div class="case-copy">
         <div><h3>The problem</h3><p>${p.challenge}</p></div>
         <div><h3>My contribution</h3><p>${p.role}</p></div>
+        <div><h3>System architecture</h3><p>${p.architecture}</p></div>
+        <div><h3>Technical challenge</h3><p>${p.technical}</p></div>
         <div><h3>How it works</h3><ul>${p.steps.map((s) => "<li>" + s + "</li>").join("")}</ul></div>
         <div><h3>Design decision</h3><p>${p.decision}</p></div>
         <div><h3>Tech stack</h3>${tags(p.tech)}</div>

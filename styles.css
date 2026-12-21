@@ -537,7 +537,20 @@ html{scrollbar-gutter:stable}
   0%,100%{transform:rotate(-.95deg)}
   50%{transform:rotate(.95deg)}
 }
-.project-content>p{margin-bottom:26px}
+.project-content>.tags{margin:16px 0 24px}
+.project-content>.tags span{background:var(--panel2);border:0;font-weight:700}
+.project-end .inline-link svg{color:var(--accent);width:16px;height:16px}
+.market{--hue:#edc5ff;--ink:#532a71}
+.planner{--hue:#f3dfa7;--ink:#125346}
+.tool-group h3{text-wrap:balance;line-height:1.2}
+.tools .tool{overflow-wrap:anywhere}
+@media(min-width:951px){
+  .tools{grid-template-columns:repeat(auto-fit,minmax(172px,1fr))}
+}
+@media(max-width:380px){
+  .tool-group .tool{gap:6px;padding:9px 7px;font-size:.81rem}
+  .tool-group .tool>span,.tool-group .tool>img{width:25px;height:25px}
+}
 
 /* Project folders share the certificate gallery’s folding cover and motion. */
 #project-folders .project-folder{
