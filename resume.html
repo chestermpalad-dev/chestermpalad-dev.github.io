@@ -7,15 +7,20 @@
 <link rel="icon" href="assets/favicon.svg">
 <style>
 * { box-sizing:border-box }
-body { margin:0; background:#eee; color:black; font:17px/1.4 "Times New Roman",Times,serif }
+body { margin:0; background:white; color:black; font:17px/1.4 "Times New Roman",Times,serif }
 nav,main { max-width:920px; margin:auto }
 nav { display:flex; justify-content:space-between; align-items:center; padding:16px; font:bold 15px Arial,sans-serif }
 button { background:white; color:black; border:1px solid; border-radius:5px; font:inherit; padding:10px 15px; cursor:pointer }
-button:hover { background:#eee }
+button:hover { background:black; color:white }
 main { padding:clamp(18px,6vw,64px); background:white; margin-bottom:36px }
-a { color:inherit; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; overflow-wrap:anywhere }
-a:hover { text-decoration-thickness:2px }
+a { color:inherit; text-decoration:none; overflow-wrap:anywhere }
+a:hover, a:focus-visible { text-decoration:underline }
 header { text-align:center }
+h2 { letter-spacing:.055em }
+@media screen {
+  body { background:white; color:black; font-family:Arial,sans-serif; font-size:16px; line-height:1.52 }
+  h2 { padding-bottom:5px }
+}
 h1,h2,h3,p,ul,dl,dd { margin:0 }
 h1 { font-size:2em; line-height:1.15 }
 header p { margin:5px 0; font-weight:bold }
@@ -35,20 +40,26 @@ ul+dl { margin-top:.6em }
   body { font-size:16px }
   h1 { font-size:1.65em }
   .contact,h3 { flex-direction:column }
+  .contact {align-items:center}
+  header p {font-size:.9em}
+  nav {font-size:14px}
   .contact>*+* { border:none }
   dl { display:block }
   dt { margin-top:.5em }
 }
 @page { size:A4; margin:12mm 14mm }
 @media print {
-  body { background:white; font-size:10.5pt; line-height:1.16 }
+  body { background:white; font-size:10.5pt; line-height:1.24 }
   nav { display:none }
   main { margin:0; padding:0; max-width:none }
   a { text-decoration:none }
   h1 { font-size:19pt }
+  h2 { font:700 10pt/1.35 Arial,sans-serif }
+  h3 { font-size:1.03em }
+  header p {font:700 9pt Arial,sans-serif; letter-spacing:.05em}
   header p { margin:2pt 0 }
-  h2 { margin:6pt 0 3pt; break-after:avoid }
-  article+article { margin-top:4pt }
+  h2 { margin:8pt 0 4pt; break-after:avoid }
+  article+article { margin-top:6pt }
   li+li { margin-top:1pt }
   ul+dl { margin-top:3pt }
   dl { row-gap:1pt }
@@ -76,73 +87,72 @@ ul+dl { margin-top:.6em }
 </header>
 <section>
 <h2>PROFESSIONAL SUMMARY</h2>
-<p>Graduating Bachelor of Science in Information Technology student with hands-on experience building web applications, APIs, and database-backed features. Familiar with full-stack development, deployment, and integrating third-party services. Seeking a junior software developer role to contribute clean, maintainable code and continue developing production-ready solutions.</p>
+<p>Graduating BS Information Technology student seeking a junior full-stack or backend developer role. Built and deployed web applications with React, Node.js and Python, including a research defense system that turns recorded feedback into revisions for panel review.</p>
 </section>
 <section>
 <h2>PROJECTS</h2>
 <article>
-<h3><a href="https://github.com/chestermpalad-dev/TheSync">TheSync — Research Defense System</a> <span>Capstone Project, 2026</span></h3>
+<h3><a href="https://thesyncsystem.online/">TheSync — Research Defense System</a> <span>Capstone Project, 2026</span></h3>
 <ul>
-  <li>Built separate dashboards for students, panelists and chairpersons to submit manuscripts, schedule defenses and record feedback. Integrated Google Drive for manuscript storage.</li>
-  <li>Used AssemblyAI to transcribe each defense and identify speakers. Connected a Python service that extracts key points from the transcript and suggests revisions for panel review.</li>
-  <li>Designed a checklist that lets students mark revisions as complete and panelists verify each change against the manuscript and the original recording.</li>
-  <li>Deployed the Node.js and MySQL application on an Ubuntu server using PM2.</li>
-  <li>Presented TheSync as part of the 2026 IT capstone program.</li>
+  <li>Built role-based dashboards for students and panelists to submit manuscripts, schedule defenses and verify revisions. Integrated Google Drive for manuscript storage.</li>
+  <li>Connected AssemblyAI transcripts to a Python service that extracts key concepts and suggests revisions. Reviewers can check each item against the recording before approval.</li>
+  <li>Deployed the Node.js and MySQL application on Ubuntu using PM2.</li>
+</ul>
+</article>
+<article>
+<h3><a href="https://bilynzo.vercel.app/">Bilynzo — Online Marketplace</a> <span>Personal Project</span></h3>
+<ul>
+  <li>Built a Next.js storefront with TypeScript, Google sign-in, a cart and order management tools for sellers.</li>
+  <li>Used Zod to validate orders and libSQL version checks to detect stock changes at checkout.</li>
+</ul>
+</article>
+<article>
+<h3><a href="https://resolvenest-chestermpalad.vercel.app/">ResolveNest — Customer Support Inbox</a> <span>Personal Project</span></h3>
+<ul>
+  <li>Built a ticket queue for assigning requests, reviewing conversation history and sharing private notes with teammates.</li>
+  <li>Built an editor for AI replies, set workspace permissions and helped add two-factor authentication.</li>
+</ul>
+</article>
+<article>
+<h3><a href="https://riches.chesterpalad-dev.workers.dev/">RiChes — Personal and Shared Planner</a> <span>Personal Project</span></h3>
+<ul>
+  <li>Built a React planner for goals, expenses and shared events. Used Cloudflare Workers and D1 to keep personal records separate and detect conflicting edits to shared calendars.</li>
 </ul>
 </article>
 <article>
 <h3><a href="https://veylnook.vercel.app/">Veylnook — Bookmark Manager</a> <span>Personal Project</span></h3>
 <ul>
-  <li>Built a React app for saving links and finding them by title, tag or collection. Used Tailwind CSS to adapt the layout for phones and desktops.</li>
-  <li>Connected Supabase authentication and storage so users can access their bookmarks across devices.</li>
-</ul>
-</article>
-<article>
-<h3>ResolveNest — Customer Support Inbox <span>Personal Project</span></h3>
-<ul>
-  <li>Built a ticket queue where support agents can assign requests, review past conversations and leave private notes for teammates.</li>
-  <li>Added an editor so agents can revise AI-generated replies before sending them to customers.</li>
-  <li>Implemented workspace permissions and helped add two-factor authentication for user accounts.</li>
+  <li>Built a searchable bookmark library with React and Tailwind CSS. Used Supabase Auth and PostgreSQL row-level security to restrict each user’s access to their own links.</li>
 </ul>
 </article>
 <article>
 <h3>Front-End Web Design Prototypes</h3>
-<ul>
-  <li><strong><a href="https://chestermpalad-dev.vercel.app/prototypes/pala/">Pala Pizza</a></strong> — Menu, pizza detail pages, shopping cart and order tracking screen.</li>
-  <li><strong><a href="https://chestermpalad-dev.vercel.app/prototypes/isla/">Isla Amihan</a></strong> — Villa comparison pages and a reservation summary with check-in and check-out dates.</li>
-  <li><strong><a href="https://chestermpalad-dev.vercel.app/prototypes/hubog/">Hubog</a></strong> — Furniture catalog, material and size guides, shopping bag and delivery screens.</li>
-  <li><strong><a href="https://chestermpalad-dev.vercel.app/prototypes/kanto/">Kanto Barber Club</a></strong> — Service menu, booking calendar and personal appointment schedule.</li>
-</ul>
+<p>Designed responsive HTML and CSS flows for <a href="https://chestermpalad-dev.vercel.app/prototypes/pala/">Pala Pizza</a> ordering, <a href="https://chestermpalad-dev.vercel.app/prototypes/isla/">Isla Amihan</a> reservations, <a href="https://chestermpalad-dev.vercel.app/prototypes/hubog/">Hubog</a> checkout and <a href="https://chestermpalad-dev.vercel.app/prototypes/kanto/">Kanto Barber Club</a> appointments.</p>
 </article>
 </section>
 <section>
 <h2>TECHNICAL SKILLS</h2>
 <dl>
-  <dt>Front end</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS</dd>
-  <dt>Back end</dt><dd>Node.js, Express.js, Python, FastAPI, REST APIs</dd>
-  <dt>Databases</dt><dd>SQL, MySQL, PostgreSQL, MariaDB, Supabase</dd>
-  <dt>Tools and services</dt><dd>Git, GitHub, Linux, PM2, Vercel, Figma, Google Drive API, AssemblyAI</dd>
+  <dt>Front end</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite</dd>
+  <dt>Back end</dt><dd>Node.js, Express.js, Python, FastAPI, REST APIs, Cloudflare Workers, Zod</dd>
+  <dt>Databases</dt><dd>SQL, MySQL, PostgreSQL, MariaDB, Supabase, SQLite, libSQL, Cloudflare D1</dd>
+  <dt>Authentication</dt><dd>NextAuth.js, Google OAuth 2.0, JWT, role-based access control, two-factor authentication</dd>
+  <dt>AI and integrations</dt><dd>AssemblyAI, spaCy, TF-IDF, OpenAI API, Google Drive API, WebSockets</dd>
+  <dt>Development tools</dt><dd>Git, GitHub, GitHub Actions, Docker, Linux, PM2, Vercel, AWS, Figma</dd>
 </dl>
 </section>
 <section>
 <h2>EDUCATION</h2>
-<h3>Bachelor of Science in Information Technology <span>2023 - 2027</span></h3>
-<p><em>College of Sciences, Technology, and Communication, Inc. - Sariaya Campus</em> | GWA: 1.25 / 94.5</p>
+<h3>Bachelor of Science in Information Technology <span>2023 – 2027 (expected)</span></h3>
+<p>CSTC College of Sciences, Technology and Communications, Inc. · Sariaya Campus · GWA 1.25 / 94.5</p>
 </section>
 <section>
-<h2>CERTIFICATIONS &amp; ACHIEVEMENTS</h2>
-<ul>
-  <li>Quezon Province Agri-Fishery Research Forum 2026</li>
-  <li>ITXP2026: DESIGN — Transforming Ideas into Interfaces with Figma</li>
-  <li>ITXP2026: CREATE — Unleashing Your Creativity with Canva</li>
-  <li>ITSC2026: Seminar and Capstone Expo — IGNiTe: Inspire Growth, Nurture Innovation and Transform Excellence through the Power of Information Technology</li>
-  <li>ITSC 2025: ELEVATE — From Data to Decisions: An Introduction to Data Analytics for Future Professionals</li>
-  <li>SYNTAX SEMINAR 2024: Behind the Screens: Exploring System and Web Administration</li>
-  <li>ITSC 2023 LIFT-OFF — Discovering IT Together Through Exploration, Collaboration, and Competition</li>
-</ul>
+<h2>CERTIFICATIONS &amp; ACTIVITIES</h2>
 <dl>
+  <dt><a href="https://chestermpalad-dev.vercel.app/#certifications">freeCodeCamp</a></dt><dd>Responsive Web Design, JavaScript, Front-End Development Libraries, Python, Relational Database, Back-End Development and APIs</dd>
   <dt>HackerRank</dt><dd>Software Engineer, Frontend Developer (React), SQL (Intermediate), REST API (Intermediate)</dd>
-  <dt>freeCodeCamp</dt><dd>Responsive Web Design, Front-End Development Libraries, Relational Database</dd>
+  <dt>Presentations</dt><dd>Presented TheSync at the 2026 IT Capstone Project Presentation at CSTC Sariaya.</dd>
+  <dt>Events</dt><dd>Quezon Province Agri-Fishery Research Forum, ITXP Figma and Canva workshops, ITSC IGNiTe, ELEVATE and LIFT-OFF, and SYNTAX Behind the Screens</dd>
 </dl>
 </section>
 </main>
