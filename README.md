@@ -16,14 +16,14 @@ Replace these files directly. The cards, detailed previews and zoom viewer use t
 | Project | Desktop | Mobile |
 | --- | --- | --- |
 | TheSync | `assets/TheSyncWeb.png` | `assets/TheSyncMobile.png` |
-| LinkVault | `assets/LinkVaultWeb.png` | `assets/LinkVaultMobile.png` |
+| Veylnook | `assets/VeylnookWeb.png` | `assets/VeylnookMobile.png` |
 | ResolveNest AI | `assets/ResolveNestWeb.png` | `assets/ResolveNestMobile.png` |
 
 A landscape 1440 × 900 desktop capture and a portrait 412 × 888 phone capture, or larger images with similar proportions, work well. The phone frame fits the supplied 742 × 1599 screenshot. The desktop card fills a 16:10 frame. The enlarged view shows the complete image. Use screens with demo data or redact personal information before publishing.
 
 ## Project folders
 
-**Full-Stack Development** includes TheSync, LinkVault and ResolveNest AI. Edit the `projects` array in `portfolio-v4.js`. Project links and technology lists appear in Full details.
+**Full-Stack Development** includes TheSync, Veylnook and ResolveNest AI. Edit the `projects` array in `portfolio-v4.js`. Project links and technology lists appear in Full details.
 
 **Web Design & Front-End** contains four fictional websites with generated photography. Go to **Projects → Web Design & Front-End → Full details → Open website**. The preview lets visitors switch between desktop and mobile layouts and jump to a sample screen. Select **Open selected page** to browse from that screen.
 

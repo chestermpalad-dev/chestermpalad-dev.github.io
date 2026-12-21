@@ -38,8 +38,8 @@
       link: ["Visit website", "https://thesyncsystem.online/", "layout"],
     },
     {
-      name: "LinkVault",
-      file: "LinkVault",
+      name: "Veylnook",
+      file: "Veylnook",
       art: "vault",
       category: "Independent · Productivity",
       intro:
@@ -55,7 +55,7 @@
       ],
       decision:
         "Collections give a link a home, while tags let it belong to several topics. A useful API reference can appear in both a project collection and a search for authentication.",
-      link: ["Visit website", "https://linkv4ult.vercel.app/", "layout"],
+      link: ["Visit website", "https://veylnook.vercel.app/", "layout"],
     },
     {
       name: "ResolveNest",
@@ -81,6 +81,40 @@
         "https://resolvenest-chestermpalad.vercel.app/",
         "layout",
       ],
+    },
+    {
+      name: "Bilynzo",
+      file: "Bilynzo",
+      art: "vault",
+      category: "Independent · Marketplace",
+      intro: "A Philippine marketplace where shoppers can browse local listings and sellers can manage products and orders.",
+      tech: ["Next.js", "React", "TypeScript", "NextAuth", "libSQL"],
+      challenge: "A shopper wants to compare products quickly. A seller needs to know which orders need attention. How can both use the same marketplace comfortably on a phone?",
+      role: "I built the responsive storefront, connected listings and orders to a SQLite-compatible database, and added Google sign-in with NextAuth.",
+      steps: [
+        "Browse categories and open a listing to review the product and price.",
+        "Add items to the cart and review the order at checkout.",
+        "Use the seller dashboard to manage listings and follow incoming orders.",
+      ],
+      decision: "I separated the seller and administrator tools from the storefront so shoppers can focus on products while sellers have a dedicated place to manage orders.",
+      link: ["Visit website", "https://bilynzo.vercel.app/", "layout"],
+    },
+    {
+      name: "RiChes",
+      file: "RiChes",
+      art: "nest",
+      category: "Independent · Personal planning",
+      intro: "A planner for mapping out goals, scheduling milestones and tracking expenses, with a shared space for two.",
+      tech: ["React", "TypeScript", "Cloudflare Workers", "Cloudflare D1"],
+      challenge: "A goal like saving for a trip involves a deadline, smaller tasks and a budget. Keeping those details in separate apps makes it easy to lose track of the next step.",
+      role: "I built the goal roadmaps, calendar and budget tracker in React and connected them to a Cloudflare Workers backend with D1 storage.",
+      steps: [
+        "Break a goal into milestones and plan when to work on them.",
+        "Review upcoming dates on the calendar and record expenses in the budget tracker.",
+        "Invite a partner to plan shared goals together.",
+      ],
+      decision: "I made partner planning optional so someone can start with a personal roadmap and invite a partner when they have a goal in common.",
+      link: ["Visit website", "https://riches.chesterpalad-dev.workers.dev/", "layout"],
     },
   ];
   const tags = (items) =>
