@@ -537,8 +537,7 @@ html{scrollbar-gutter:stable}
   0%,100%{transform:rotate(-.95deg)}
   50%{transform:rotate(.95deg)}
 }
-.project-content>.tags{margin:16px 0 24px}
-.project-content>.tags span{background:var(--panel2);border:0;font-weight:700}
+.project-content>p{margin-bottom:26px}
 .project-end .inline-link svg{color:var(--accent);width:16px;height:16px}
 .market{--hue:#edc5ff;--ink:#532a71}
 .planner{--hue:#f3dfa7;--ink:#125346}

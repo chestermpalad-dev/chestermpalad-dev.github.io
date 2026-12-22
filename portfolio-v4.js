@@ -161,7 +161,6 @@
       </button>
       <div class="project-content">
         <span class="meta">${p.category}</span><h4>${p.name}</h4><p>${p.intro}</p>
-        ${tags(folder.concepts ? ["HTML5", "CSS3", ...p.tech] : p.tech.slice(0, 3))}
         <div class="project-end"><button class="btn" aria-label="Full details for ${p.name}" type="button" ${action}>${icon("book")}Full details</button>
           ${folder.concepts ? "" : link([p.link[0], p.link[1], "arrow-up-right"], "inline-link", p.name)}
         </div>

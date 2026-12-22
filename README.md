@@ -38,7 +38,7 @@ To edit a website, open its folder and start with `index.html` and `site.css`. T
 | File | What to edit |
 | --- | --- |
 | `index.html` | Introduction, experience, education, navigation and contact links |
-| `portfolio-v4.js` | Project order, case studies, project links, tabs and certificate records. The first three technologies in each project appear on its card. The first project is featured and linked from the capstone entry. |
+| `portfolio-v4.js` | Project order, case studies, project links, tabs and certificate records. The technologies for each project appear in its Full details view. The first project is featured and linked from the capstone entry. |
 | `script.js` | Seven technology groups, logo paths, symbols, theme, audio and contact settings |
 | `styles.css` | Typography, responsive layouts, theme colors, project cards and skill groups |
 | `resume.html` | Résumé content and A4 print styles. Use **Print or save PDF** to export it. |
