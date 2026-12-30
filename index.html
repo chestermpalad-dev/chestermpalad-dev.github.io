@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b0c0e">
-  <meta name="description" content="Chester Mikhail Palad, full-stack developer. Explore TheSync, Bilynzo, ResolveNest, RiChes, Veylnook and four front-end website prototypes. View credentials and get in touch.">
+  <meta name="description" content="Chester Mikhail Palad, full-stack developer in the Philippines. Explore my web apps, how I use AI in development, and how I design access controls for user data.">
   <title>Chester Mikhail Palad · Full-stack Developer</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg?v=2">
   <link rel="preload" as="image" href="assets/skyline.webp">
@@ -82,10 +82,10 @@
       <div class="wrap hero">
         <div class="intro-copy">
           <p class="availability"><span></span>Open to opportunities</p>
-          <h1 id="hero-title">Building digital<br>experiences</h1>
-          <p class="role">Software Developer <span>/</span> AI Enthusiast</p>
-          <p class="lede">I build modern web applications that combine intuitive interfaces, reliable backend systems, and intelligent integrations to solve real-world problems.</p>
-          <p class="lede goal">Focused on building meaningful products and turning complex challenges into practical digital solutions.</p>
+          <h1 id="hero-title">Full-stack<br>developer</h1>
+          <p class="role">Chester Mikhail Palad</p>
+          <p class="lede">I build web apps with React, Node.js and Python. I’m currently studying system design and application security.</p>
+          <p class="lede goal">AI helps me write a first draft faster. I review the code, test it and decide what to keep.</p>
           <div class="actions">
             <a class="btn primary" href="#projects"><span data-icon="layers"></span>View projects</a>
             <a class="btn" target="_blank" rel="noopener" href="resume.html"><span data-icon="file"></span>Résumé</a>
@@ -171,12 +171,13 @@
           </button>
         </div>
         <div class="story">
-          <p class="kicker">My background</p>
-          <h2 id="about-title">A little about me</h2>
-          <h3>Driven by curiosity, growing through experience</h3>
-          <p>I'm a graduating Bachelor of Science in Information Technology student at CSTC Sariaya with a passion for software development and emerging technologies.</p>
-          <p>Through academic and independent projects, I’ve gained hands-on experience in full-stack development, database management, API integration, artificial intelligence, and application deployment.</p>
-          <p>I’m currently seeking an opportunity to begin my professional career, contribute to real-world projects, and grow alongside experienced developers in a collaborative environment.</p>
+          <p class="kicker">About me</p>
+          <h2 id="about-title">How I build</h2>
+          <p>I’m a fourth-year BS Information Technology student at CSTC Sariaya. While building TheSync, our research defense capstone, I had to answer a question that changed how I think about security.</p>
+          <h3>Who should be able to approve a revision?</h3>
+          <p>Students can mark their work complete. Only a panelist or chairperson can verify it. That distinction shaped how I designed the permissions behind the interface.</p>
+          <p>It’s why I keep working on the fundamentals. When AI suggests a change, I trace the request from the screen to the database and check what happens if someone signs in with a different role.</p>
+          <a class="inline-link" href="#stack">See the AI tools I use<span data-icon="arrow-up-right"></span></a>
         </div>
       </section>
       <section id="experience" class="section career" aria-labelledby="experience-title">
@@ -184,14 +185,14 @@
         <div class="track">
           <article>
             <div class="milestone">
-              <span class="kicker">2026 · Capstone</span>
+              <span class="kicker">Aug – Nov 2026</span>
               <h3>Full-stack developer</h3>
-              <p>CSTC Sariaya</p>
+              <p>CSTC Sariaya · Capstone project</p>
             </div>
             <div class="work-samples">
               <div>
-                <h4>TheSync</h4>
-                <p>I built the research defense workflow from manuscript submission to revision approval. I connected Google Drive and AssemblyAI so a panelist can check a suggested revision against the original discussion.</p>
+                <h4>TheSync · Research defense system</h4>
+                <p>I built the manuscript submission and review workflow for our team’s capstone. I connected Google Drive storage with defense records and used AssemblyAI transcripts to turn panel feedback into a checklist students could follow.</p>
                 <button class="inline-link" type="button" data-project="0" aria-label="Read the case study for TheSync">Read case study<span data-icon="arrow-up-right"></span></button>
               </div>
             </div>
@@ -203,7 +204,7 @@
             </div>
             <div class="work-samples">
               <div>
-                <p>I’m improving my design and development skills by building my own projects.</p>
+                <p>I built Veylnook to organize private bookmarks and RiChes to share plans with a partner. In Veylnook, I used PostgreSQL row-level security so each person can access only their own links.</p>
                 <a class="inline-link" href="#projects">View projects<span data-icon="arrow-up-right"></span></a>
               </div>
             </div>
@@ -236,7 +237,34 @@
           <div id="project-folders"></div>
           <div id="project-collection" hidden></div>
         </div>
-        <div role="tabpanel" tabindex="0" id="stack" aria-labelledby="tab-stack" hidden></div>
+        <div role="tabpanel" tabindex="0" id="stack" aria-labelledby="tab-stack" hidden>
+          <section class="ai-workflow" aria-labelledby="ai-title">
+            <p class="kicker">Most used</p>
+            <h3 id="ai-title">AI tools in my workflow</h3>
+            <div class="ai-tools">
+              <article>
+                <span data-icon="terminal"></span>
+                <h4>Claude &amp; Claude Code</h4>
+                <p>I compare approaches in Claude, then use Claude Code to trace a feature across files and draft changes.</p>
+              </article>
+              <article>
+                <span data-icon="chat"></span>
+                <h4>ChatGPT</h4>
+                <p>I work through error messages, look for edge cases and turn debugging notes into documentation.</p>
+              </article>
+              <article>
+                <span data-icon="waveform"></span>
+                <h4>ElevenLabs</h4>
+                <p>I turn scripts into voiceovers and adjust the pacing and pronunciation for narrated videos.</p>
+              </article>
+            </div>
+            <div class="review-note">
+              <span data-icon="shield"></span>
+              <p><strong>How I review a change</strong> In Veylnook, I check that a private bookmark opens for its owner and stays private when another account requests the same record.</p>
+            </div>
+          </section>
+          <div id="tech-groups"></div>
+        </div>
         <div role="tabpanel" id="certifications" aria-labelledby="tab-certifications" hidden>
           <div id="folders"></div>
           <div id="collection" hidden></div>

@@ -2,7 +2,11 @@
 
 [Portfolio](https://chestermpalad-dev.vercel.app/) · [Résumé](https://chestermpalad-dev.vercel.app/resume.html) · [Tech stack](https://chestermpalad-dev.vercel.app/#stack) · [Certificates](https://chestermpalad-dev.vercel.app/#certifications)
 
-I’m a graduating BS Information Technology student at CSTC Sariaya. I build web applications with React, Node.js and Python. My capstone connects recorded research feedback to a checklist that students and panelists can review together.
+I’m a graduating BS Information Technology student at CSTC Sariaya. I build web applications with React, Node.js and Python. As a full-stack developer on TheSync, our CSTC capstone (August–November 2026), I built a workflow that turns recorded feedback into a revision checklist for students and panelists.
+
+## How I use AI
+
+I use Claude and Claude Code to explore code and draft changes, ChatGPT for debugging and documentation, and ElevenLabs for voiceovers. I’m studying system design and application security. One question I use when reviewing a feature is whether the server enforces the same permissions as the interface. In TheSync, a student can mark a revision complete, but only a panelist or chairperson can verify it.
 
 ## Full-stack projects
 
@@ -37,11 +41,11 @@ To edit a website, open its folder and start with `index.html` and `site.css`. T
 
 | File | What to edit |
 | --- | --- |
-| `index.html` | Introduction, experience, education, navigation and contact links |
+| `index.html` | Introduction, AI workflow, experience, education, navigation and contact links |
 | `portfolio-v4.js` | Project order, case studies, project links, tabs and certificate records. The technologies for each project appear in its Full details view. The first project is featured and linked from the capstone entry. |
 | `script.js` | Seven technology groups, logo paths, symbols, theme, audio and contact settings |
 | `styles.css` | Typography, responsive layouts, theme colors, project cards and skill groups |
-| `resume.html` | Résumé content and A4 print styles. Use **Print or save PDF** to export it. |
+| `resume.html` | Résumé content and A4 print styles. After edits, choose **Print** and save as A4 without browser headers or footers. Replace `Chester_Mikhail_Palad_Resume.pdf` to refresh the download. |
 | `lanyard.js` and `motion.js` | ID card interaction, intro animation and portrait effects |
 
 The contact form opens a draft in the visitor’s email app by default. Keep secret keys out of the browser code.

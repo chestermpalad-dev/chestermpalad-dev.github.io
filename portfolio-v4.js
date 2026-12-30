@@ -7,7 +7,7 @@
       name: "TheSync",
       file: "TheSync",
       art: "sync",
-      category: "Capstone · CSTC Sariaya",
+      category: "CSTC Sariaya · Capstone · Aug – Nov 2026",
       intro: "Students can trace a requested revision back to the panel discussion. Reviewers can compare the revised manuscript with the original feedback.",
       tech: ["Node.js", "MySQL", "Python", "AssemblyAI", "Express.js", "FastAPI", "spaCy", "TF-IDF", "Google Drive API", "JavaScript", "HTML5", "CSS3"],
       challenge: "After a defense, a student needs to know what to change, who suggested it and whether the panel accepted the revision. When recordings and manuscript notes live in different places, that history is hard to follow.",
@@ -239,7 +239,7 @@
     });
   });
 
-  byId("stack").innerHTML = stack
+  byId("tech-groups").innerHTML = stack
     .map(
       (s) => `
     <article class="tool-group"><h3>${s.title}</h3>

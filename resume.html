@@ -10,8 +10,12 @@
 body { margin:0; background:white; color:black; font:17px/1.4 "Times New Roman",Times,serif }
 nav,main { max-width:920px; margin:auto }
 nav { display:flex; justify-content:space-between; align-items:center; padding:16px; font:bold 15px Arial,sans-serif }
-button { background:white; color:black; border:1px solid; border-radius:5px; font:inherit; padding:10px 15px; cursor:pointer }
-button:hover { background:black; color:white }
+button,.download { background:white; color:black; border:1px solid; border-radius:5px; font:inherit; padding:10px 15px; cursor:pointer }
+button:hover,.download:hover { background:black; color:white; text-decoration:none }
+nav { gap:10px; flex-wrap:wrap }
+nav a:first-child { margin-right:auto }
+.download { background:black; color:white; border-color:black }
+.download:hover { text-decoration:underline }
 main { padding:clamp(18px,6vw,64px); background:white; margin-bottom:36px }
 a { color:inherit; text-decoration:none; overflow-wrap:anywhere }
 a:hover, a:focus-visible { text-decoration:underline }
@@ -42,23 +46,24 @@ ul+dl { margin-top:.6em }
   .contact,h3 { flex-direction:column }
   .contact {align-items:center}
   header p {font-size:.9em}
-  nav {font-size:14px}
+  nav {font-size:14px; padding:14px; gap:8px}
+  button,.download { padding:9px }
   .contact>*+* { border:none }
   dl { display:block }
   dt { margin-top:.5em }
 }
 @page { size:A4; margin:12mm 14mm }
 @media print {
-  body { background:white; font-size:10.5pt; line-height:1.24 }
+  body { background:white; font-size:10.5pt; line-height:1.22; font-family:"Times New Roman", "Liberation Serif", serif }
   nav { display:none }
   main { margin:0; padding:0; max-width:none }
   a { text-decoration:none }
   h1 { font-size:19pt }
-  h2 { font:700 10pt/1.35 Arial,sans-serif }
+  h2 { font:700 10pt/1.35 Arial,"Liberation Sans",sans-serif }
   h3 { font-size:1.03em }
-  header p {font:700 9pt Arial,sans-serif; letter-spacing:.05em}
+  header p {font:700 9pt Arial,"Liberation Sans",sans-serif; letter-spacing:.05em}
   header p { margin:2pt 0 }
-  h2 { margin:8pt 0 4pt; break-after:avoid }
+  h2 { margin:7pt 0 3pt; break-after:avoid }
   article+article { margin-top:6pt }
   li+li { margin-top:1pt }
   ul+dl { margin-top:3pt }
@@ -68,12 +73,12 @@ ul+dl { margin-top:.6em }
 </style>
 </head>
 <body>
-<nav><a href="https://chestermpalad-dev.vercel.app/">← Portfolio</a><button type="button" onclick="window.print()">Print or save PDF</button></nav>
+<nav><a href="./index.html">← Portfolio</a><button type="button" onclick="window.print()">Print</button><a href="Chester_Mikhail_Palad_Resume.pdf" download class="download">Download PDF</a></nav>
 <main>
 
 <header>
 <h1>CHESTER MIKHAIL PALAD</h1>
-<p>ENTRY-LEVEL SOFTWARE DEVELOPER  |  FULL-STACK DEVELOPMENT</p>
+<p>FULL-STACK DEVELOPER</p>
 <div class="contact">
 <span>Sariaya, Quezon, Philippines</span>
 <a href="tel:+639122266018">+639122266018</a>
@@ -86,23 +91,27 @@ ul+dl { margin-top:.6em }
 </div>
 </header>
 <section>
-<h2>PROFESSIONAL SUMMARY</h2>
-<p>Graduating BS Information Technology student seeking a junior full-stack or backend developer role. Built and deployed web applications with React, Node.js and Python, including a research defense system that turns recorded feedback into revisions for panel review.</p>
+<h2>SUMMARY</h2>
+<p>Fourth-year BS Information Technology student building web apps with React, Node.js and Python. I’m studying system design and application security. I use AI to draft code and test cases, then review the changes and check permissions for each user role.</p>
 </section>
 <section>
-<h2>PROJECTS</h2>
+<h2>PROJECT EXPERIENCE</h2>
 <article>
-<h3><a href="https://thesyncsystem.online/">TheSync — Research Defense System</a></h3>
+<h3><a href="https://thesyncsystem.online/">Full-Stack Developer · TheSync Capstone</a> <span>August – November 2026</span></h3>
+<p><strong>CSTC College of Sciences, Technology and Communications, Inc.</strong> · Sariaya Campus</p>
 <ul>
-  <li>Built role-based dashboards for students and panelists to submit manuscripts, schedule defenses and verify revisions. Integrated Google Drive for manuscript storage.</li>
-  <li>Connected AssemblyAI transcripts to a Python service that extracts key concepts and suggests revisions. Reviewers can check each item against the recording before approval.</li>
-  <li>Deployed the Node.js and MySQL application on Ubuntu using PM2.</li>
+  <li>Built a research defense system with Node.js and MySQL. Students submit manuscripts and mark revisions complete. Only panelists and chairpersons can verify them.</li>
+  <li>Linked manuscripts in Google Drive to defense records. Used Python to extract suggested revisions from AssemblyAI transcripts so panelists could check each item against the recording.</li>
+  <li>Deployed the application on Ubuntu and managed the Node.js process with PM2.</li>
 </ul>
 </article>
+</section>
+<section>
+<h2>SELECTED PROJECTS</h2>
 <article>
 <h3><a href="https://bilynzo.vercel.app/">Bilynzo — Online Marketplace</a></h3>
 <ul>
-  <li>Built a Next.js storefront with TypeScript, Google sign-in, a cart and order management tools for sellers.</li>
+  <li>Developed a Next.js storefront with TypeScript, Google sign-in, a cart and seller order management.</li>
   <li>Used Zod to validate orders and libSQL version checks to detect stock changes at checkout.</li>
 </ul>
 </article>
@@ -110,7 +119,7 @@ ul+dl { margin-top:.6em }
 <h3><a href="https://resolvenest-chestermpalad.vercel.app/">ResolveNest — Customer Support Inbox</a></h3>
 <ul>
   <li>Built a ticket queue for assigning requests, reviewing conversation history and sharing private notes with teammates.</li>
-  <li>Built an editor for AI replies, set workspace permissions and helped add two-factor authentication.</li>
+  <li>Added an editor for AI drafts, configured workspace permissions and helped implement two-factor authentication.</li>
 </ul>
 </article>
 <article>
@@ -127,7 +136,7 @@ ul+dl { margin-top:.6em }
 </article>
 <article>
 <h3>Front-End Web Design Prototypes</h3>
-<p>Designed responsive HTML and CSS flows for <a href="https://chestermpalad-dev.vercel.app/prototypes/pala/">Pala Pizza</a> ordering, <a href="https://chestermpalad-dev.vercel.app/prototypes/isla/">Isla Amihan</a> reservations, <a href="https://chestermpalad-dev.vercel.app/prototypes/hubog/">Hubog</a> checkout and <a href="https://chestermpalad-dev.vercel.app/prototypes/kanto/">Kanto Barber Club</a> appointments.</p>
+<p>Designed responsive ordering and booking flows for <a href="https://chestermpalad-dev.vercel.app/prototypes/pala/">Pala Pizza</a>, <a href="https://chestermpalad-dev.vercel.app/prototypes/isla/">Isla Amihan</a>, <a href="https://chestermpalad-dev.vercel.app/prototypes/hubog/">Hubog</a> and <a href="https://chestermpalad-dev.vercel.app/prototypes/kanto/">Kanto Barber Club</a>.</p>
 </article>
 </section>
 <section>
@@ -136,7 +145,8 @@ ul+dl { margin-top:.6em }
   <dt>Front end</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite</dd>
   <dt>Back end</dt><dd>Node.js, Express.js, Python, FastAPI, REST APIs, Cloudflare Workers, Zod</dd>
   <dt>Databases</dt><dd>SQL, MySQL, PostgreSQL, MariaDB, Supabase, SQLite, libSQL, Cloudflare D1</dd>
-  <dt>Authentication</dt><dd>NextAuth.js, Google OAuth 2.0, JWT, role-based access control, two-factor authentication</dd>
+  <dt>Security</dt><dd>Role-based access control, row-level security, OAuth 2.0, JWT, two-factor authentication</dd>
+  <dt>AI tools</dt><dd>Claude, Claude Code, ChatGPT, ElevenLabs (voiceovers)</dd>
   <dt>AI and integrations</dt><dd>AssemblyAI, spaCy, TF-IDF, OpenAI API, Google Drive API, WebSockets</dd>
   <dt>Development tools</dt><dd>Git, GitHub, GitHub Actions, Docker, Linux, PM2, Vercel, AWS, Figma</dd>
 </dl>
@@ -144,14 +154,14 @@ ul+dl { margin-top:.6em }
 <section>
 <h2>EDUCATION</h2>
 <h3>Bachelor of Science in Information Technology <span>2023 – 2027 (expected)</span></h3>
-<p>CSTC College of Sciences, Technology and Communications, Inc. · Sariaya Campus · GWA 1.25 / 94.5</p>
+<p>CSTC Sariaya · GWA 1.25 / 94.5</p>
 </section>
 <section>
 <h2>CERTIFICATIONS &amp; ACTIVITIES</h2>
 <dl>
   <dt><a href="https://chestermpalad-dev.vercel.app/#certifications">freeCodeCamp</a></dt><dd>Responsive Web Design, JavaScript, Front-End Development Libraries, Python, Relational Database, Back-End Development and APIs</dd>
   <dt>HackerRank</dt><dd>Software Engineer, Frontend Developer (React), SQL (Intermediate), REST API (Intermediate)</dd>
-  <dt>Presentations</dt><dd>Presented TheSync at the 2026 IT Capstone Project Presentation at CSTC Sariaya.</dd>
+  <dt>Presentations</dt><dd>Presented TheSync at CSTC Sariaya’s 2026 IT Capstone Project Presentation.</dd>
   <dt>Events</dt><dd>Quezon Province Agri-Fishery Research Forum, ITXP Figma and Canva workshops, ITSC IGNiTe, ELEVATE and LIFT-OFF, and SYNTAX Behind the Screens</dd>
 </dl>
 </section>
