@@ -6,7 +6,7 @@ I’m a graduating BS Information Technology student at CSTC Sariaya. I build we
 
 ## How I use AI
 
-I use Claude and Claude Code to explore code and draft changes, ChatGPT for debugging and documentation, and ElevenLabs for voiceovers. I’m studying system design and application security. One question I use when reviewing a feature is whether the server enforces the same permissions as the interface. In TheSync, a student can mark a revision complete, but only a panelist or chairperson can verify it.
+I use Claude Code, OpenAI Codex, GitHub Copilot and ChatGPT for coding and debugging. I use n8n for automation, the OpenAI API for app features and ElevenLabs for voiceovers. I’m studying system design and application security, so I pay particular attention to data access when I review and test changes.
 
 ## Full-stack projects
 
@@ -24,7 +24,7 @@ I use Claude and Claude Code to explore code and draft changes, ChatGPT for debu
 
 Open `index.html` in a browser or serve this directory with VS Code Live Server. The portfolio uses HTML, CSS and JavaScript and has no build step. The five applications above run separately. This repository contains their case studies and previews.
 
-## Front-end prototypes
+## Frontend development prototypes
 
 Each prototype has 15 linked HTML pages, including a landing page, login, registration and a sample account. The fields display fictional details. Buttons link to prewritten pages. These sites use only HTML and CSS. They never collect credentials, create accounts, take payments, submit orders or reserve appointments.
 
@@ -43,7 +43,7 @@ To edit a website, open its folder and start with `index.html` and `site.css`. T
 | --- | --- |
 | `index.html` | Introduction, AI workflow, experience, education, navigation and contact links |
 | `portfolio-v4.js` | Project order, case studies, project links, tabs and certificate records. The technologies for each project appear in its Full details view. The first project is featured and linked from the capstone entry. |
-| `script.js` | Seven technology groups, logo paths, symbols, theme, audio and contact settings |
+| `script.js` | Seven technology groups, logo paths, theme, audio and contact settings |
 | `styles.css` | Typography, responsive layouts, theme colors, project cards and skill groups |
 | `resume.html` | Résumé content and A4 print styles. After edits, choose **Print** and save as A4 without browser headers or footers. Replace `Chester_Mikhail_Palad_Resume.pdf` to refresh the download. |
 | `lanyard.js` and `motion.js` | ID card interaction, intro animation and portrait effects |
@@ -59,3 +59,8 @@ The gallery groups six freeCodeCamp credentials, twenty HackerRank credentials a
 ### Navigation
 
 Direct links use `#projects`, `#full-stack`, `#web-design`, `#stack` and `#certifications`. Arrow keys move between tabs. Escape closes a dialog. The site honors reduced-motion preferences.
+
+
+### Portfolio icons
+
+The transparent images in `assets/logos/stack` are based on supplied graphics. The Codex, GitHub Copilot and n8n SVGs come from [LobeHub Icons](https://github.com/lobehub/lobe-icons) under the included [MIT license](assets/logos/stack/LobeHub-LICENSE.txt). The names and marks belong to their respective owners.

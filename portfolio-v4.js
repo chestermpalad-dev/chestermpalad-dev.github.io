@@ -122,7 +122,7 @@
     },
     {
       slug: "web-design",
-      name: "Web Design & Front-End",
+      name: "Web Design & Frontend Development",
       noun: "website prototypes",
       covers: ["assets/concepts/isla.webp", "assets/concepts/pala.webp"],
       glyph: "layout",
@@ -249,7 +249,7 @@
           `<div class="tool">${
             techLogoFiles[name]
               ? `<img src="assets/logos/${techLogoFiles[name]}" alt="" loading="lazy" width="34" height="34">`
-              : `<span aria-hidden="true">${icon(techSymbols[name] || "code")}</span>`
+              : `<span aria-hidden="true">${icon("code")}</span>`
           }${name}</div>`,
       )
       .join("")}</div></article>`,
@@ -472,7 +472,7 @@
           "frontend-developer-react",
           "Frontend Developer (React)",
           "27E5C9DBB815",
-          "A role-based assessment covering React components, JavaScript and styling for front-end applications.",
+          "A role-based assessment covering React components, JavaScript and styling for frontend applications.",
         ),
         hr(
           "java-basic",

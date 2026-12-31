@@ -10,10 +10,6 @@ const CONFIG = {
   soundVolume: 0.13,
 };
 const ICONS = {
-  terminal: '<rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/>',
-  chat: '<path d="M21 13a5 5 0 0 1-5 5H9l-6 3V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5Z"/><path d="M8 9h8m-8 4h5"/>',
-  waveform: '<path d="M2 10v4m4-8v12m4-15v18m4-13v8m4-11v14m4-9v4"/>',
-  shield: '<path d="M12 2C9 4 6 5 3.5 5v6c0 5 3.5 9 8.5 11 5-2 8.5-6 8.5-11V5C18 5 15 4 12 2Z"/><path d="m8.5 12 2.5 2.5 5-5"/>',
   cloud: '<path d="M7 19h11a4.5 4.5 0 0 0 .6-9A7 7 0 0 0 5 8.5 5.5 5.5 0 0 0 7 19Z"/>',
   key: '<circle cx="16" cy="8" r="5"/><path d="m12 12-9 9v-5l6-6M6 18l2 2"/>',
   check: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="m7 12 3 3 7-7"/>',
@@ -79,11 +75,11 @@ function renderIcons(root = document) {
 }
 const stack = [
   {
-    title: "Front end",
+    title: "Frontend Development",
     items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Vite"],
   },
   {
-    title: "Back end",
+    title: "Backend Development",
     items: ["Node.js", "Express.js", "Python", "FastAPI", "REST APIs", "Cloudflare Workers"],
   },
   {
@@ -95,8 +91,8 @@ const stack = [
     items: ["JWT", "NextAuth.js", "Google OAuth 2.0", "Role-based access (RBAC)", "Row-level security", "Two-factor auth"],
   },
   {
-    title: "AI & NLP in my apps",
-    items: ["AssemblyAI", "OpenAI API", "spaCy", "TF-IDF"],
+    title: "Speech & language processing",
+    items: ["AssemblyAI", "spaCy", "TF-IDF", "ElevenLabs (voiceovers)"],
   },
   {
     title: "Cloud & DevOps",
@@ -107,15 +103,23 @@ const stack = [
     items: ["Git", "GitHub", "Figma", "Google APIs", "WebSockets", "Zod"],
   },
 ];
-// Fallback symbols use the same icon set as the navigation.
-const techSymbols = {
-  Vite: "zap", "Cloudflare Workers": "cloud", SQLite: "database",
-  libSQL: "database", "Cloudflare D1": "database", JWT: "key", "Row-level security": "shield",
-  "NextAuth.js": "key", "Google OAuth 2.0": "key",
-  "Role-based access (RBAC)": "layers", "Two-factor auth": "phone",
-  spaCy: "book", "TF-IDF": "search", WebSockets: "activity", Zod: "check",
-};
 const techLogoFiles = {
+  Vite: "stack/vite.webp",
+  "Cloudflare Workers": "stack/workers.webp",
+  SQLite: "stack/sqlite.webp",
+  libSQL: "stack/libsql.webp",
+  "Cloudflare D1": "stack/cloudflare.webp",
+  JWT: "stack/jwt.webp",
+  "NextAuth.js": "stack/nextauth.webp",
+  "Google OAuth 2.0": "stack/google-oauth.webp",
+  "Role-based access (RBAC)": "stack/rbac.webp",
+  "Row-level security": "stack/rls.webp",
+  "Two-factor auth": "stack/two-factor.webp",
+  spaCy: "stack/spacy.webp",
+  "TF-IDF": "stack/tf-idf.webp",
+  "ElevenLabs (voiceovers)": "stack/elevenlabs.webp",
+  WebSockets: "stack/websockets.webp",
+  Zod: "stack/zod.webp",
   HTML5: "html.png",
   CSS3: "css.png",
   JavaScript: "javascript.png",
@@ -135,7 +139,6 @@ const techLogoFiles = {
   Figma: "figma.png",
   "Google APIs": "googleapi.png",
   AssemblyAI: "assemblyai.png",
-  "OpenAI API": "openai.png",
   Git: "git.png",
   GitHub: "github.png",
   Docker: "docker.png",
